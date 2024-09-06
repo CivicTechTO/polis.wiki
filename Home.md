@@ -3,9 +3,9 @@ Welcome to the polis wiki maintained by Civic Tech Toronto Polis group!
 # About polis
 Polis is a tool aim to connect people through the internet and encourage individual efforts that contribute to the overall well-being of our society. This is in direct contrast to the harmful and unproductive nature of some social media platforms.
 
-Useful links:
+Useful links:  
 🚀 [Polis](https://pol.is/) official website and hosting  
-🔗 Our polis repository on [GitHub](https://github.com/NewJerseyStyle/polis)  
+🔗 Our [polis repository on GitHub](https://github.com/NewJerseyStyle/polis)  
 🗃️ [Meeting notes](https://link.civictech.ca/polis) of the polis group  
 ✨ [BotPolisCodeHelper - Poe](https://poe.com/BotPolisCodeHelper) an assistant with knowledge of the Polis codebase  
 🔍 A demo [Polis conversation](https://pol.is/7tjrvrz3cz) ([QR code](https://drive.google.com/open?id=1sHz-lesr02rtmIJu-0nlOAvq_XsrZAiT)) to get a hand on experience with Polis  
