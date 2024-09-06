@@ -4,8 +4,10 @@ Backend:
 * Express.js
 * PostgreSQL
 * Clojure (Math)
+
 Frontend:
 * ReactJS
+
 Deployment:
 * Docker
 * Docker compose
