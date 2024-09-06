@@ -11,8 +11,9 @@ Useful links:
 🔍 A demo [Polis conversation](https://pol.is/7tjrvrz3cz) ([QR code](https://drive.google.com/open?id=1sHz-lesr02rtmIJu-0nlOAvq_XsrZAiT)) to get a hand on experience with Polis  
 
 # Short cut to wiki
-🧭 Showcases  
-📹 Blog  
+🧭 Tutorials  
+📹 [Blog](https://github.com/NewJerseyStyle/polis/discussions/categories/show-and-tell)  
+👨‍🏫 [Blog HOW-TO](Polis-in-Practice)  
 💻 [Deployment HOW-TO](Deployment)  
 👨‍💻 Developer manual
 
