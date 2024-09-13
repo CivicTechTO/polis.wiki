@@ -9,6 +9,7 @@ Useful links:
 🗃️ [Meeting notes](https://link.civictech.ca/polis) of the polis group  
 ✨ [BotPolisCodeHelper - Poe](https://poe.com/BotPolisCodeHelper) an assistant with knowledge of the Polis codebase  
 🔍 A demo [Polis conversation](https://pol.is/7tjrvrz3cz) ([QR code](https://drive.google.com/open?id=1sHz-lesr02rtmIJu-0nlOAvq_XsrZAiT)) to get a hand on experience with Polis  
+🐳 The repositories for container images of our branches on [Docker Hub](https://hub.docker.com/repositories/newjerseystyle)
 
 # Short cut to wiki
 🧭 Tutorials  
