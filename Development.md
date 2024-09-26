@@ -14,6 +14,37 @@ Deployment:
 * Docker swarm (we are testing)
 * Kubernetes (we plan to test)
 
+# Develop with Docker Compose
+Run the services with Docker Compose locally
+1. If it is your first time setup on the machine
+```bash
+# Get all code and configuration files
+git clone https://github.com/compdemocracy/polis.git
+# Enter the correct directory as working directory
+cd polis
+# Build all docker image and configurate environment for multiple docker instances using `docker compose`
+docker compose --env-file example.env up --build 
+```
+> ⚠️ Usually it end up running into error in connection with database. Press and hold `Ctrl` and the press `C` until it stops. Then follow step 2 to restart the server.
+
+2. Start the server
+```bash
+docker compose --env-file example.env up
+```
+
+3. Check the UI and behavior in browser
+
+4. Edit the code
+
+5. Restart the server
+```bash
+# Press and hold `Ctrl` and the press `C` now docker compose is stopping
+#^C
+
+# Start the server
+docker compose --env-file example.env up
+```
+
 # Develop UI with storybook
 The repository is [https://github.com/CivicTechTO/polis-storybook](https://github.com/CivicTechTO/polis-storybook)
 ## Requirements
