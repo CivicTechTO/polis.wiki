@@ -15,16 +15,32 @@ Deployment:
 * Kubernetes (we plan to test)
 
 # Develop UI with storybook
-> ⚠️ Under construction 🚧 👷 
+The repository is [https://github.com/CivicTechTO/polis-storybook](https://github.com/CivicTechTO/polis-storybook)
+## Requirements
+* NodeJS v18
+* Git
 ## How to setup and run story book
-1. If you have not install nodejs, you should go to nodejs and install...
-2. Clone the polis-storybook directory and enter the dir
+1. If you have not installed Node.js, install it
 ```bash
-git clone ...
-cd ...
+# Installing Node Version Manager
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
+# Use Node Version Manager to install version 18 of Node
+nvm install 18
+# Start using version 18 of Node
+nvm use 18
+```
+2. Clone the polis-storybook directory and enter the directory, pull all submodules from GitHub
+```bash
+git checkout https://github.com/CivicTechTO/polis-storybook
+cd polis-storybook
+
+git submodule update --init
 ```
 3. use `npm` command to run the UI
 ```bash
 npm install
-npm run
+```
+4. use `npm` command to run the UI
+```bash
+npm run storybook
 ```
