@@ -1,3 +1,29 @@
+## Why
+Not having the perfect system for democracy is not a good excuse of dictatorships.
+
+Not having perfect tool should not be excuse of doing something, so as we see Polis.
+
+Polis is not perfect, but we do believe we should use it and other electronic democracy infrastructure to improve the way we exchange opinions.
+
+## Live Streaming
+This experiment is the key practice we do right at the moment.
+
+### Tasks
+1. We find a meeting in [council meeting Schedule](https://secure.toronto.ca/council/#/meetingSchedule) that:
+    1. Is a Committee meeting
+    2. Has short agenda
+2. We setup a Polis conversation on [pol.is](https://pol.is/) and setup some seed comments to engage people.
+3. Announce on social media pages that we are going to have a live re-streaming for Committee meeting on YouTube with a Polis conversation and invite people to watch. (We may also invite people to propose topic but we are not going to do it right now)
+4. Use [OBS](https://obsproject.com/) to do live streaming.
+    1. Connect OBS to our YouTube channel... 🚧 
+5. Copy the URL of YouTube Live Streaming from City Council YouTube channel
+    1. Open the YouTube Live of the scheduled Committee meeting from City Council YouTube channel
+    2. Right click on video and select copy URL
+6. In OBS, edit the input source of media and paste the URL
+7. Create QR code for the Polis conversation URL
+8. ... 🚧 
+
+# Documentation & sharing
 Historical record for experiments we did in the past and potential experimental direction we can try in future.
 
 Project closures of past experiments should Post in [Discussion - categories/show-and-tell](https://github.com/NewJerseyStyle/polis/discussions/categories/show-and-tell)
@@ -7,6 +33,7 @@ Project plan for proposing ideas should Post in [Discussion - categories/ideas](
 Other actions we should take
 * Regular [share] summary with list of proposals for community members to review
 * Regular [share] most valuable project of the year for re-cap and learn
+
 
 # Templates
 ## Project closure
