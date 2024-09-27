@@ -46,7 +46,7 @@ If you cannot edit the page
 Final verification
 - screen reader (different result from different screen readers... is there a standard for all?, Web Content Accessibility Guidelines (WCAG) standard gives wide compatibility for different screen readers)
 
-
+Online resources
 - WebAIM examples
 - Chartability
 - [highcharts.com](https://www.google.com/url?q=http://highcharts.com&sa=D&source=calendar&usd=2&usg=AOvVaw2GdUOwmeAcLzPI2DAmfHYv)
