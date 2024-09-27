@@ -32,3 +32,23 @@ If you cannot edit the page
 ## template for test result
 
 ## screen reader / keyboard navi tool
+
+## UX
+> all content should be easy to understand (UX) also a part of Accessibility
+
+## Resources
+
+> Auto test first, check with WCAG
+
+- [https://www.deque.com/axe/](https://www.google.com/url?q=https://www.deque.com/axe/&sa=D&source=calendar&usd=2&usg=AOvVaw2zLYEcEB_EUwuIkEeQliAw)
+- Wave(?)
+
+Final verification
+- screen reader (different result from different screen readers... is there a standard for all?, Web Content Accessibility Guidelines (WCAG) standard gives wide compatibility for different screen readers)
+
+
+- WebAIM examples
+- Chartability
+- [highcharts.com](https://www.google.com/url?q=http://highcharts.com&sa=D&source=calendar&usd=2&usg=AOvVaw2GdUOwmeAcLzPI2DAmfHYv)
+- Web Content Accessibility Guidelines (WCAG) success criteria (level AA or AAA, we can take a look)
+- [https://developer.mozilla.org/en-US/docs/Web/Accessibility](https://www.google.com/url?q=https://developer.mozilla.org/en-US/docs/Web/Accessibility&sa=D&source=calendar&usd=2&usg=AOvVaw0uMm8pyplQWl_J1H9bpcJv)
