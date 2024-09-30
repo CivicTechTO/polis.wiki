@@ -1,9 +1,9 @@
 ## Why
-Not having the perfect system for democracy is not a good excuse of dictatorships.
+We do not have the perfect tool, but we do believe we should use it and other electronic democracy infrastructure to improve the way we exchange opinions.
 
-Not having perfect tool should not be excuse of doing something, so as we see Polis.
+While technical team is focusing in improving Polis and inventing better solution, Polis in Practice focus in applying existing tools for opinions exchanging.
 
-Polis is not perfect, but we do believe we should use it and other electronic democracy infrastructure to improve the way we exchange opinions.
+The two main Practices are [Live Streaming](#Live-Streaming) and [Street Interview](#Street-Interview)
 
 ## Live Streaming
 This experiment is the key practice we do right at the moment.
@@ -22,6 +22,9 @@ This experiment is the key practice we do right at the moment.
 6. In OBS, edit the input source of media and paste the URL
 7. Create QR code for the Polis conversation URL
 8. ... 🚧 
+
+## Street Interview
+🚧 
 
 # Documentation & sharing
 Historical record for experiments we did in the past and potential experimental direction we can try in future.
