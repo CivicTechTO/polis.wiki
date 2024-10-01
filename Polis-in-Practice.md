@@ -15,7 +15,7 @@ This experiment is the key practice we do right at the moment.
 2. We setup a Polis conversation on [pol.is](https://pol.is/) and setup some seed comments to engage people.
 3. Announce on social media pages that we are going to have a live re-streaming for Committee meeting on YouTube with a Polis conversation and invite people to watch. (We may also invite people to propose topic but we are not going to do it right now)
 4. Use [OBS](https://obsproject.com/) to do live streaming.
-    1. Connect OBS to our YouTube channel... 🚧 
+    1. Connect OBS to our YouTube channel: [OBS forum thread YouTube guide](https://obsproject.com/forum/threads/guide-how-to-stream-to-youtube.4333/)
 5. Copy the URL of YouTube Live Streaming from City Council YouTube channel
     1. Open the YouTube Live of the scheduled Committee meeting from City Council YouTube channel
     2. Right click on video and select copy URL
