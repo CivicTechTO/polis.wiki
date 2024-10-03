@@ -24,7 +24,7 @@ This experiment is the key practice we do right at the moment.
 8. ... 🚧 
 
 ## Street Interview
-🚧 https://docs.google.com/document/d/1f2NZyzT_HAeC6h2HJt-rW5zb9t7KLzxFmsjn22a2RIw/edit?usp=sharing
+📑 The [rundown sheet for the Polis on Street is in Google document](https://docs.google.com/document/d/1f2NZyzT_HAeC6h2HJt-rW5zb9t7KLzxFmsjn22a2RIw/edit?usp=sharing)
 
 # Documentation & sharing
 Historical record for experiments we did in the past and potential experimental direction we can try in future.
