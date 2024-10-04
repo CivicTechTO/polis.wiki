@@ -27,7 +27,50 @@ If you cannot edit the page
 - Create a [new issue about Documentation](https://github.com/CivicTechTO/polis/issues/new?assignees=&labels=docs&projects=&template=documentation.md)
 - Tell us where and what to change
 
-## auto tool tutorial
+## Automated Accessibility Tool Tutorial
+axe DevTools and WAVE are two browser extension tools we use for free automated accessibility testing.
+### axe DevTools
+#### Installation
+axe highlights issues (broken down by categories) that do not meet WCAG guidelines, and for each issue, has a link to a standalone article dedicated to the specific issue. To install, visit the respective link for the browser of your choice:
+- [Google Chrome](https://chrome.google.com/webstore/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd)
+- [Mozilla Firefox](https://addons.mozilla.org/en-US/firefox/addon/axe-devtools/)
+- [Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/axe-devtools-web-access/kcenlimkmjjkdfcaleembgmldmnnlfkn)
+#### Running a Test
+To start a test, open your browser's developer tools and navigate to the "axe DevTools" tab. From the extension start screen, click "Full Page Scan" to run an automated scan of the entire page.
+#### Results
+The issues overview contains the total number of issues found along with a breakdown, which act as "filters" to view specific issue types or categories:
+- "Automatic Issues": Issues found during the automated scan
+- "Needs Review": Potential issues in which axe-core was not able to determine with absolute certainty were true issues. This can often occur with color contrast calculations for text over background images or complex gradients.
+- "Best Practices": Issues that do not necessarily conform to WCAG success criterion but are industry accepted practices that improve the user experience
+
+Issues are grouped by the rules that have been "violated". Each violated rule is expandable, and contains:
+- the rule description
+- a "Highlight" button (that toggles a highlight around the affected element)
+- a "more information" link (link to the dedicated help page for the given rule)
+- "Element location" (the generated CSS selector for the element with the accessibility issue)
+- Remediation guidance (information on how to fix the issue)
+
+
+
+### WAVE
+The WAVE browser extension is a free accessibility tool by WebAIM. WAVE provides visual feedback about accessibility by injecting icons onto the page. WAVE facilitates human evaluation and educates about accessibility issues.
+#### Installation
+To install, visit the respective link for the browser of your choice:
+- [Google Chrome](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh)
+- [Mozilla Firefox](https://addons.mozilla.org/en-US/firefox/addon/wave-accessibility-tool/)
+- [Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/wave-evaluation-tool/khapceneeednkiopkkbgkibbdoajpkoj)
+#### Running a Test
+To run a test, click on the WAVE icon to the right of your browser address bar, or select "WAVE this page" from the context menu.
+#### Results
+WAVE evaluates a page by 6 categories:
+- **errors** (failures to meet WCAG that will impact certain users with disabilities)
+- **contrast errors** (text that does not meet WCAG contrast requirements)
+- **alerts** (potential accessibility issues that requires further human evaluation)
+- **features** (elements that improve accessibility when implemented correctly)
+- **structural elements** (elements that improve accessibility when implemented correctly)
+- **ARIA** (use of ARIA on the page: ensure that labels are used correctly)
+
+The Details tab gives a further breakdown of each category, allowing you to toggle the appearance of the icon types on the page. Each icon type has a reference link (i button) that provides useful context about the rule/guideline and recommended ways to comply. Greyed-out icons refer to elements that are in the HTML but are hidden by CSS. 
 
 ## template for test result
 
