@@ -83,7 +83,7 @@ WAVE evaluates a page by 6 categories:
 - **contrast errors** (text that does not meet WCAG contrast requirements)
 - **alerts** (potential accessibility issues that requires further human evaluation)
 - **features** (elements that improve accessibility when implemented correctly)
-- **structural elements** (elements that improve accessibility when implemented correctly)
+- **structural elements** (identified elements on the page that give it its structure)
 - **ARIA** (use of ARIA on the page: ensure that labels are used correctly)
 
 The Details tab gives a further breakdown of each category, allowing you to toggle the appearance of the icon types on the page. Each icon type has a reference link (`i` button) that provides useful context about the rule/guideline and recommended ways to comply. Greyed-out icons refer to elements that are in the HTML but are hidden by CSS. 
