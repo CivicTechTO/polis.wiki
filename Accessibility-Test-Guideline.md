@@ -29,8 +29,8 @@ If you cannot edit the page
 
 ## Test with Automated Accessibility Tool
 `Axe DevTools` and `WAVE` are two browser extension tools we use for free automated accessibility testing.
-- 🪓 Jump to [Axe DevTools](#Axe-DevTools)
-- 👋 Jump to [WAVE](#WAVE)
+- 🪓 Jump to [how to test with Axe DevTools](#Axe-DevTools)
+- 👋 Jump to [how to test with WAVE](#WAVE)
 ### Axe DevTools
 **Axe** highlights issues (broken down by categories) that do not meet **WCAG guidelines**, and for each issue, has a link to a standalone article dedicated to the specific issue.
 #### Installation
