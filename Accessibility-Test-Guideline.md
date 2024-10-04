@@ -11,12 +11,14 @@ For team member:
     1. Or run into issue and change the `Status` to `Pending`
         1. Raise the issue on Tuesday meeting
 
-For tester: 🚧 
+For tester:
 1. Go to Google sheet
 2. Pick a page that does not have a test report
 3. Follow the [tutorial](#test-with-automated-accessibility-tool) to generate report
 4. Follow the [template](#template-for-test-result) to add the test result into the Google sheet
-5. Follow sth to create issues on [issue page](https://github.com/CivicTechTO/polis/issues)
+5. 🚧 Follow the [tutorial]() to manually verify some detailed test that automated test tool may not notice
+6. 🚧 Follow the [UX guideline]() to check the web page behavior does not jam with perception
+7. 🚧 Follow sth to create issues on [issue page](https://github.com/CivicTechTO/polis/issues)
 
 ## Issues
 ### Mistake in this Guideline
