@@ -14,7 +14,7 @@ For team member:
 For tester: 🚧 
 1. Go to Google sheet
 2. Pick a page that does not have a test report
-3. Follow the [tutorial](#auto-tool-tutorial) to generate report
+3. Follow the [tutorial](#test-with-automated-accessibility-tool) to generate report
 4. Follow the [template](#template-for-test-result) to add the test result into the Google sheet
 5. Follow sth to create issues on [issue page](https://github.com/CivicTechTO/polis/issues)
 
@@ -27,16 +27,21 @@ If you cannot edit the page
 - Create a [new issue about Documentation](https://github.com/CivicTechTO/polis/issues/new?assignees=&labels=docs&projects=&template=documentation.md)
 - Tell us where and what to change
 
-## Automated Accessibility Tool Tutorial
-axe DevTools and WAVE are two browser extension tools we use for free automated accessibility testing.
-### axe DevTools
+## Test with Automated Accessibility Tool
+`Axe DevTools` and `WAVE` are two browser extension tools we use for free automated accessibility testing.
+### Axe DevTools
+**Axe** highlights issues (broken down by categories) that do not meet **WCAG guidelines**, and for each issue, has a link to a standalone article dedicated to the specific issue.
 #### Installation
-axe highlights issues (broken down by categories) that do not meet WCAG guidelines, and for each issue, has a link to a standalone article dedicated to the specific issue. To install, visit the respective link for the browser of your choice:
+To install, visit the respective link for the browser of your choice:
 - [Google Chrome](https://chrome.google.com/webstore/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd)
 - [Mozilla Firefox](https://addons.mozilla.org/en-US/firefox/addon/axe-devtools/)
 - [Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/axe-devtools-web-access/kcenlimkmjjkdfcaleembgmldmnnlfkn)
-#### Running a Test
-To start a test, open your browser's developer tools and navigate to the "axe DevTools" tab. From the extension start screen, click "Full Page Scan" to run an automated scan of the entire page.
+#### To run a Test
+To test the home page of `pol.is` for example
+1. Open browser and go to [pol.is](https://pol.is/home)
+2. Open your browser's developer tools (Press `F12`) and navigate to the `axe DevTools` tab.
+3. From the extension start screen, click `Full Page Scan` to run an automated scan of the entire page.
+4. 🕙 Wait
 #### Results
 The issues overview contains the total number of issues found along with a breakdown, which act as "filters" to view specific issue types or categories:
 - "Automatic Issues": Issues found during the automated scan
@@ -50,17 +55,24 @@ Issues are grouped by the rules that have been "violated". Each violated rule is
 - "Element location" (the generated CSS selector for the element with the accessibility issue)
 - Remediation guidance (information on how to fix the issue)
 
-
+#### To report a problem
+1. Go to [Access issue log Google spreadsheet](https://docs.google.com/spreadsheets/d/176knLyqkJ0vxFMH-qtWi9J17-oJ3-ChdLQkISd59oOY/edit?gid=0#gid=0)
+2. See if the problem already exist
+3. In case problem is not recorded, refer to [template](#template-for-test-result) add the issue to the spreadsheet
+4. 🎉 Thank you!
 
 ### WAVE
-The WAVE browser extension is a free accessibility tool by WebAIM. WAVE provides visual feedback about accessibility by injecting icons onto the page. WAVE facilitates human evaluation and educates about accessibility issues.
+The `WAVE` browser extension is a free accessibility tool by WebAIM. `WAVE` provides visual feedback about accessibility by injecting icons onto the page. `WAVE` facilitates human evaluation and educates about accessibility issues.
 #### Installation
 To install, visit the respective link for the browser of your choice:
 - [Google Chrome](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh)
 - [Mozilla Firefox](https://addons.mozilla.org/en-US/firefox/addon/wave-accessibility-tool/)
 - [Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/wave-evaluation-tool/khapceneeednkiopkkbgkibbdoajpkoj)
-#### Running a Test
-To run a test, click on the WAVE icon to the right of your browser address bar, or select "WAVE this page" from the context menu.
+#### To run a Test
+To test the home page of `pol.is` for example
+1. Open browser and go to [pol.is](https://pol.is/home)
+2. Click on the WAVE icon to the right of your browser address bar, or select "WAVE this page" from the context menu.
+3. 🕙 Wait
 #### Results
 WAVE evaluates a page by 6 categories:
 - **errors** (failures to meet WCAG that will impact certain users with disabilities)
@@ -70,10 +82,16 @@ WAVE evaluates a page by 6 categories:
 - **structural elements** (elements that improve accessibility when implemented correctly)
 - **ARIA** (use of ARIA on the page: ensure that labels are used correctly)
 
-The Details tab gives a further breakdown of each category, allowing you to toggle the appearance of the icon types on the page. Each icon type has a reference link (i button) that provides useful context about the rule/guideline and recommended ways to comply. Greyed-out icons refer to elements that are in the HTML but are hidden by CSS. 
+The Details tab gives a further breakdown of each category, allowing you to toggle the appearance of the icon types on the page. Each icon type has a reference link (`i` button) that provides useful context about the rule/guideline and recommended ways to comply. Greyed-out icons refer to elements that are in the HTML but are hidden by CSS. 
+
+#### To report a problem
+1. Go to [Access issue log Google spreadsheet](https://docs.google.com/spreadsheets/d/176knLyqkJ0vxFMH-qtWi9J17-oJ3-ChdLQkISd59oOY/edit?gid=0#gid=0)
+2. See if the problem already exist
+3. In case problem is not recorded, refer to [template](#template-for-test-result) add the issue to the spreadsheet
+4. 🎉 Thank you!
 
 ## template for test result
-
+🚧 (how to add issue to the log)
 ## screen reader / keyboard navi tool
 
 ## UX
