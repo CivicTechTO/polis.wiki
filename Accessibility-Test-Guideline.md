@@ -43,9 +43,10 @@ To install, visit the respective link for the browser of your choice:
 #### To run a Test
 To test the home page of `pol.is` for example
 1. Open browser and go to [pol.is](https://pol.is/home)
-2. Open your browser's developer tools (Press `F12`) and navigate to the `axe DevTools` tab.
-3. From the extension start screen, click `Full Page Scan` to run an automated scan of the entire page.
-4. 🕙 Wait
+2. Open your browser's developer tools (Press `ctrl` + `shift` + `i`).
+3. Navigate to the `axe DevTools` tab from the more tools (`>>`) drop-down.
+4. From the extension start screen, click `Full Page Scan` to run an automated scan of the entire page.
+5. 🕙 Wait
 #### Results
 The issues overview contains the total number of issues found along with a breakdown, which act as "filters" to view specific issue types or categories:
 - "Automatic Issues": Issues found during the automated scan
