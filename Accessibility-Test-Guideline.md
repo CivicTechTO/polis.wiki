@@ -12,13 +12,38 @@ For team member:
         1. Raise the issue on Tuesday meeting
 
 For tester:
-1. Go to Google sheet
-2. Pick a page that does not have a test report
-3. Follow the [tutorial](#test-with-automated-accessibility-tool) to generate report
-4. Follow the [template](#template-for-test-result) to add the test result into the Google sheet
-5. 🚧 Follow the [tutorial]() to manually verify some detailed test that automated test tool may not notice
-6. 🚧 Follow the [UX guideline]() to check the web page behavior does not jam with perception
-7. 🚧 Follow sth to create issues on [issue page](https://github.com/CivicTechTO/polis/issues)
+> Page need to be tested are:
+> - [home page](https://pol.is/home)
+> - [open participation page](https://pol.is/4cvkai2ctw)
+> - [closed participation page](https://pol.is/5esrbenwxs)
+> - [report page](https://pol.is/report/r7f89nk32sjuknecjbrxp)
+> - [sign in page](https://pol.is/signin)
+> Three phase of testing will be carry out during the test:
+> 1. Test using automated devtool
+> 2. Test manually using screen reader and keyboard navigator and try to find the behavior that does not meet [Web Content Accessibility Guidelines (WCAG) standard](https://www.w3.org/TR/WCAG21/)
+> 3. Browse and review the user experience
+
+**Phase 1 Test**:
+1. Go to [Google sheet](https://docs.google.com/spreadsheets/d/176knLyqkJ0vxFMH-qtWi9J17-oJ3-ChdLQkISd59oOY/edit?gid=0#gid=0)
+2. Find a page that does not have a test report (In testing phases we also list pages need to be tested in [task list](https://github.com/orgs/CivicTechTO/projects/4/views/1) so people can assign themselves)
+3. Follow the [tutorial](#test-with-automated-accessibility-tool) to generate test result
+4. Follow the [tutorial](#A-Guide-to-add-test-results) to add the test result into the Google sheet
+
+**Phase 2 Test**:
+1. Go to [Google sheet](https://docs.google.com/spreadsheets/d/176knLyqkJ0vxFMH-qtWi9J17-oJ3-ChdLQkISd59oOY/edit?gid=0#gid=0)
+2. Find a page that does not have a test report (In testing phases we also list pages need to be tested in [task list](https://github.com/orgs/CivicTechTO/projects/4/views/1) so people can assign themselves)
+3. 🚧 Follow the [tutorial]() to manually verify some detailed test that automated test tool may not notice
+4. Follow the [tutorial](#A-Guide-to-add-test-results) to add the test result into the Google sheet
+
+**Phase 3 Test**:
+1. Go to [Google sheet](https://docs.google.com/spreadsheets/d/176knLyqkJ0vxFMH-qtWi9J17-oJ3-ChdLQkISd59oOY/edit?gid=0#gid=0)
+2. Find a page that does not have a test report (In testing phases we also list pages need to be tested in [task list](https://github.com/orgs/CivicTechTO/projects/4/views/1) so people can assign themselves)
+3. 🚧 Follow the [UX guideline]() to check the web page behavior does not jam with perception
+4. Follow the [tutorial](#A-Guide-to-add-test-results) to add the test result into the Google sheet
+
+**Phase 4**:
+1. Go to [Google sheet](https://docs.google.com/spreadsheets/d/176knLyqkJ0vxFMH-qtWi9J17-oJ3-ChdLQkISd59oOY/edit?gid=0#gid=0)
+2. 🚧 Follow sth to convert all issues recorded into GitHub issues on [issue page](https://github.com/CivicTechTO/polis/issues) so developers can follow up
 
 ## Issues
 ### Mistake in this Guideline
@@ -93,19 +118,21 @@ The Details tab gives a further breakdown of each category, allowing you to togg
 #### To report a problem
 1. Go to [Access issue log Google spreadsheet](https://docs.google.com/spreadsheets/d/176knLyqkJ0vxFMH-qtWi9J17-oJ3-ChdLQkISd59oOY/edit?gid=0#gid=0)
 2. See if the problem already exist
-3. In case problem is not recorded, refer to [template](#template-for-test-result) add the issue to the spreadsheet
+3. In case problem is not recorded, refer to [guide to add the issue to the spreadsheet](#A-Guide-to-add-test-results)
 4. 🎉 Thank you!
 
 ## A Guide to add test results
+### Axe
 1. In the extension, click on the `Highlight` button, it will toggle a highlight around the affected element(s).
 2. Browse through the affected elements using the `>` icon button.
-3. In the Google sheet, add the nature of the issue under the "Issue title" column.
-4. Under the "Component/Area" section, add title of the affected area. This will depend on the nature of scan you perform- `Full page` or `Partial Scan`.
-5. Use the remediation guidance to describe the issue details under the Comments column.
-6. Select from the drop-down the "source" of the test.
-7. Enter the name of the affected component under the "Affected element" column.
-8. Lastly, enter your name under the "Identified by" column.
-
+3. Go to [Google sheet](https://docs.google.com/spreadsheets/d/176knLyqkJ0vxFMH-qtWi9J17-oJ3-ChdLQkISd59oOY/edit?gid=0#gid=0)
+4. Add the nature of the issue under the "Issue title" column.
+5. Under the "Component/Area" section, add title of the affected area. This will depend on the nature of scan you perform- `Full page` or `Partial Scan`.
+6. Use the remediation guidance to describe the issue details under the Comments column.
+7. Select from the drop-down the "source" of the test.
+8. Enter the name of the affected component under the "Affected element" column.
+9. Lastly, enter your name under the "Identified by" column.
+10. And wait to get credited 🎉 
 
 ## screen reader / keyboard navi tool
 
@@ -114,17 +141,10 @@ The Details tab gives a further breakdown of each category, allowing you to togg
 
 ## Resources
 
-> Auto test first, check with WCAG
+This section provides links to valuable resources for web accessibility:
 
-- [https://www.deque.com/axe/](https://www.google.com/url?q=https://www.deque.com/axe/&sa=D&source=calendar&usd=2&usg=AOvVaw2zLYEcEB_EUwuIkEeQliAw)
-- Wave(?)
-
-Final verification
-- screen reader (different result from different screen readers... is there a standard for all?, Web Content Accessibility Guidelines (WCAG) standard gives wide compatibility for different screen readers)
-
-Online resources
-- WebAIM examples
-- Chartability
-- [highcharts.com](https://www.google.com/url?q=http://highcharts.com&sa=D&source=calendar&usd=2&usg=AOvVaw2GdUOwmeAcLzPI2DAmfHYv)
-- Web Content Accessibility Guidelines (WCAG) success criteria (level AA or AAA, we can take a look)
-- [https://developer.mozilla.org/en-US/docs/Web/Accessibility](https://www.google.com/url?q=https://developer.mozilla.org/en-US/docs/Web/Accessibility&sa=D&source=calendar&usd=2&usg=AOvVaw0uMm8pyplQWl_J1H9bpcJv)
+* **WebAIM Tutorial and Examples:** [https://webaim.org/resources/quickref/](https://webaim.org/resources/quickref/) - Examples and tutorials on web accessibility best practices.
+* **Chartability:** [https://chartability.github.io/POUR-CAF/](https://chartability.github.io/POUR-CAF/) - A workflow and framework for evaluating the accessibility of data visualizations, systems, and interfaces.
+* **WCAG Success Criteria (AA/AAA):**  [https://www.w3.org/TR/WCAG21/](https://www.w3.org/TR/WCAG21/) - The Web Content Accessibility Guidelines; defines success criteria for accessible web content.
+* **Mozilla Developer Network (MDN) - Web Accessibility:** [https://developer.mozilla.org/en-US/docs/Web/Accessibility](https://developer.mozilla.org/en-US/docs/Web/Accessibility) - Comprehensive documentation on web accessibility from Mozilla.
+* **Highcharts:** [http://highcharts.com](http://highcharts.com) - A charting library with built-in accessibility features, including keyboard navigation, screen reader support, and options for high contrast themes.
