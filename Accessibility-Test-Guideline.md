@@ -97,7 +97,16 @@ The Details tab gives a further breakdown of each category, allowing you to togg
 4. 🎉 Thank you!
 
 ## template for test result
-🚧 (how to add issue to the log)
+1. In the extension, click on the `Highlight` button, it will toggle a highlight around the affected element(s).
+2. Browse through the affected elements using the `>` icon button.
+3. In the Google sheet, add the nature of the issue under the "Issue title" column.
+4. Under the "Component/Area" section, add title of the affected area. This will depend on the nature of scan you perform- `Full page` or `Partial Scan`.
+5. Use the remediation guidance to describe the issue details under the Comments column.
+6. Select from the drop-down the "source" of the test.
+7. Enter the name of the affected component under the "Affected element" column.
+8. Lastly, enter your name under the "Identified by" column.
+
+
 ## screen reader / keyboard navi tool
 
 ## UX
