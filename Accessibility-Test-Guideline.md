@@ -64,7 +64,7 @@ Issues are grouped by the rules that have been "violated". Each violated rule is
 #### To report a problem
 1. Go to [Access issue log Google spreadsheet](https://docs.google.com/spreadsheets/d/176knLyqkJ0vxFMH-qtWi9J17-oJ3-ChdLQkISd59oOY/edit?gid=0#gid=0)
 2. See if the problem already exist
-3. In case problem is not recorded, refer to [template](#template-for-test-result) add the issue to the spreadsheet
+3. In case problem is not recorded, refer to [the guide](#a-guide-to-add-test-results) to add the issue to the spreadsheet
 4. 🎉 Thank you!
 
 ### WAVE
@@ -96,7 +96,7 @@ The Details tab gives a further breakdown of each category, allowing you to togg
 3. In case problem is not recorded, refer to [template](#template-for-test-result) add the issue to the spreadsheet
 4. 🎉 Thank you!
 
-## template for test result
+## A Guide to add test results
 1. In the extension, click on the `Highlight` button, it will toggle a highlight around the affected element(s).
 2. Browse through the affected elements using the `>` icon button.
 3. In the Google sheet, add the nature of the issue under the "Issue title" column.
