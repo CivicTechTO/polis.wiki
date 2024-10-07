@@ -18,6 +18,7 @@ For tester:
 > - [closed participation page](https://pol.is/5esrbenwxs)
 > - [report page](https://pol.is/report/r7f89nk32sjuknecjbrxp)
 > - [sign in page](https://pol.is/signin)
+
 > Three phase of testing will be carry out during the test:
 > 1. Test using automated devtool
 > 2. Test manually using screen reader and keyboard navigator and try to find the behavior that does not meet [Web Content Accessibility Guidelines (WCAG) standard](https://www.w3.org/TR/WCAG21/)
@@ -45,7 +46,7 @@ For tester:
 1. Go to [Google sheet](https://docs.google.com/spreadsheets/d/176knLyqkJ0vxFMH-qtWi9J17-oJ3-ChdLQkISd59oOY/edit?gid=0#gid=0)
 2. 🚧 Follow sth to convert all issues recorded into GitHub issues on [issue page](https://github.com/CivicTechTO/polis/issues) so developers can follow up
 
-## Issues
+## Troubleshoot
 ### Mistake in this Guideline
 If you can find the edit button on this page
 - Refine the guideline for performing Accessibility Testing
@@ -53,6 +54,12 @@ If you can find the edit button on this page
 If you cannot edit the page
 - Create a [new issue about Documentation](https://github.com/CivicTechTO/polis/issues/new?assignees=&labels=docs&projects=&template=documentation.md)
 - Tell us where and what to change
+
+### Run into trouble
+1. You are working on a task
+2. Things does not happen as expected
+3. You are confused, looking for help
+4. Raise the problem you met in Slack or [create GitHub issue](https://github.com/CivicTechTO/polis/issues)
 
 ## Test with Automated Accessibility Tool
 `Axe DevTools` and `WAVE` are two browser extension tools we use for free automated accessibility testing.
