@@ -1,18 +1,14 @@
-# Tech stack
-Backend:
-* Typescript
-* Express.js
-* PostgreSQL
-* Clojure (Math)
+# Essential knowledge
+> ℹ️ Try to follow Git flow branching strategy.
+When you edit the code, try not to edit within our repository.
+1. You should make a fork of [the repository](https://github.com/CivicTechTO/polis).
+2. You should create a branch:
+    1. If you are fixing a bug, name the branch with `fix/issue-<issue number>-<key word of issue>` (e.g. `fix/issues-25-display-button`)
+    2. If you are adding feature described in [issues](https://github.com/CivicTechTO/polis/issues), name the branch with `feature/<key word about feature>-issue-<issue number>` (e.g. `feature/a11y-module-issue-13`)
+3. Work on your code and write clear commit message so we can verify the code easily
+4. Create pull request to our `edge` branch from your repository with changelog (so we know what you did, then we can verify your changes and test the code for integration test) in case changelog is too trivial for you, leverage AIs to write it is also a good idea.
+5. Wait for review and get merged. 🎉
 
-Frontend:
-* ReactJS
-
-Deployment:
-* Docker
-* Docker compose
-* Docker swarm (we are testing)
-* Kubernetes (we plan to test)
 
 # Develop with Docker Compose
 Run the services with Docker Compose locally
@@ -44,6 +40,21 @@ docker compose --env-file example.env up
 # Start the server
 docker compose --env-file example.env up
 ```
+## Tech stack
+Backend:
+* Typescript
+* Express.js
+* PostgreSQL
+* Clojure (Math)
+
+Frontend:
+* ReactJS
+
+Deployment:
+* Docker
+* Docker compose
+* Docker swarm (we are testing)
+* Kubernetes (we plan to test)
 
 # Develop UI with storybook
 The repository is [https://github.com/CivicTechTO/polis-storybook](https://github.com/CivicTechTO/polis-storybook)
