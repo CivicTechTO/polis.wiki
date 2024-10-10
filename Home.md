@@ -69,3 +69,5 @@ We have knowledge base in [HackMD](https://hackmd.io/@patcon/conversa-calls/http
 We have [meeting notes of hacknights](https://docs.google.com/document/d/1HzLaCfJTVXvtIGWZgkDoahi-V2N58l2QRamt3KlqgeQ/edit) in Google Document.
 
 We organize helpful information in the Wiki here for our developer and new members as their reference.
+
+> ⚠️ We may still miss something important, you can help us to find them and add them as a contributor in documentation!
