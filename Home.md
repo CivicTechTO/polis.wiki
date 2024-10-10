@@ -18,20 +18,21 @@ Useful links:
 💻 [Deployment HOW-TO](Deployment)  
 👨‍💻 Developer manual
 
+# If you...
+* have an idea about using polis for something!
+  * [Tell us](#Communication) and do it together 🔥 
+* think you can do something to polis 🔧 
+  * [Tell us](#Communication) and open issues and do whatever you want!
+  * And share your progress 💖 
+* are using polis or working on polis 👷 
+  * [Join us in slack! Yet better join us in person](#Communication) 😃 
+  * Join [Discord Polis user group](https://discord.gg/rCJewTQH) is also good 👍 
+* hate polis because you had bad experience with it 😢 
+  * [Tell us to add it on todo list](#Communication) and help us recruit some helpers to fix it 🚧 
+
 # About us
 We believe that facilitating collective intelligence and fostering mutual understanding within communities is essential for our community.
 Polis is a good engagement tool for large-scale, open-ended feedback gathering.
-
-## If you...
-* have an idea about using polis for something!
-  * Tell us in slack and do it together 🔥 
-* think you can do something to polis 🔧 
-  * Tell us in slack and open issues and do whatever you want!
-  * And share your progress 💖 
-* are using polis or working on polis 👷 
-  * Join us in slack! Yet better join us in person 😃 
-* hate polis because you had bad experience with it 😢 
-  * Tell us to add it on todo list and recruit some helper to fix it 🚧 
 
 ## Communication
 We host in-person meetings every Tuesday at [CivicTechTO hacknights](https://civictech.ca/)
