@@ -22,6 +22,17 @@ Useful links:
 We believe that facilitating collective intelligence and fostering mutual understanding within communities is essential for our community.
 Polis is a good engagement tool for large-scale, open-ended feedback gathering.
 
+## If...
+* You got an idea about using polis for something!
+  * Tell us in slack and do it together 🔥 
+* You think you can do something to polis 🔧 
+  * Tell us in slack and open issues and do whatever you want!
+  * And share your progress 💖 
+* You are using polis or working on polis 👷 
+  * Join us in slack! Yet better join us in person 😃 
+* You hate polis because you had bad experience with it 😢 
+  * Tell us to add it on todo list and recruit some helper to fix it 🚧 
+
 ## Communication
 We host in-person meetings every Tuesday at [CivicTechTO hacknights](https://civictech.ca/)
 .
