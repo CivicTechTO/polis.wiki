@@ -1,4 +1,4 @@
-# Essential knowledge
+# Get started
 > ℹ️ Try to follow Git flow branching strategy.
 When you edit the code, try not to edit within our repository.
 1. You should make a fork of [the repository](https://github.com/CivicTechTO/polis).
