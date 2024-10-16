@@ -6,6 +6,7 @@ Polis is a tool aim to connect people through the internet and encourage individ
 Useful links:  
 🚀 [Polis](https://pol.is/) official website and hosting  
 🔗 Our [polis repository on GitHub](https://github.com/CivicTechTO/polis)  
+🌐 [Storybook](https://github.com/CivicTechTO/polis-storybook) to accelerate frontend development
 🗃️ [Meeting notes](https://link.civictech.ca/polis) of the polis group  
 ✨ [BotPolisCodeHelper - Poe](https://poe.com/BotPolisCodeHelper) an assistant with knowledge of the Polis codebase  
 🔍 A demo [Polis conversation](https://pol.is/7tjrvrz3cz) ([QR code](https://drive.google.com/open?id=1sHz-lesr02rtmIJu-0nlOAvq_XsrZAiT)) to get a hand on experience with Polis  
