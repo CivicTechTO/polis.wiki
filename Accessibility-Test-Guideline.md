@@ -66,8 +66,10 @@ If you cannot edit the page
 - 🪓 Jump to [how to test with Axe DevTools](#Axe-DevTools)
 - 👋 Jump to [how to test with WAVE](#WAVE)
 ### Axe DevTools
-**Axe** highlights issues (broken down by categories) that do not meet **WCAG guidelines**, and for each issue, has a link to a standalone article dedicated to the specific issue.
-#### Installation
+<details>
+  <summary>(Click to expand) <strong>Axe</strong> highlights issues (broken down by categories) that do not meet <strong>WCAG guidelines</strong>, and for each issue, has a link to a standalone article dedicated to the specific issue.</summary>
+  
+  #### Installation
 To install, visit the respective link for the browser of your choice:
 - [Google Chrome](https://chrome.google.com/webstore/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd)
 - [Mozilla Firefox](https://addons.mozilla.org/en-US/firefox/addon/axe-devtools/)
@@ -98,9 +100,12 @@ Issues are grouped by the rules that have been "violated". Each violated rule is
 2. See if the problem already exist
 3. In case problem is not recorded, refer to [the guide](#a-guide-to-add-test-results) to add the issue to the spreadsheet
 4. 🎉 Thank you!
+</details>
 
 ### WAVE
-The `WAVE` browser extension is a free accessibility tool by WebAIM. `WAVE` provides visual feedback about accessibility by injecting icons onto the page. `WAVE` facilitates human evaluation and educates about accessibility issues.
+<details>
+  <summary>(Click to expand) The <strong>WAVE</strong> browser extension is a free accessibility tool by WebAIM. <strong>WAVE</strong> provides visual feedback about accessibility by injecting icons onto the page. <strong>WAVE</strong> facilitates human evaluation and educates about accessibility issues.</summary>
+
 #### Installation
 To install, visit the respective link for the browser of your choice:
 - [Google Chrome](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh)
@@ -127,6 +132,10 @@ The Details tab gives a further breakdown of each category, allowing you to togg
 2. See if the problem already exist
 3. In case problem is not recorded, refer to [guide to add the issue to the spreadsheet](#A-Guide-to-add-test-results)
 4. 🎉 Thank you!
+</details>
+
+### Accessibility Insights
+🚧 To be added
 
 ## A Guide to add test results
 ### Axe
