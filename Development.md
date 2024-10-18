@@ -12,6 +12,10 @@ When you edit the code, try not to edit within our repository.
 4. Create pull request to our `default` branch `edge-civictechto` from your repository with changelog (so we know what you did, then we can verify your changes and test the code for integration test) in case changelog is too trivial for you, leverage AIs to write it is also a good idea.
 5. Wait for review and get merged. 🎉
 
+> ℹ️ `edge` branch only accept merge from upstream, and only merge into `edge-civictechto` branch.
+> `edge-civictechto` do not accept commit, only accept merge from feature/issue/doc/`edge` other branches.
+
+
 # Develop with Docker Compose
 Run the services with Docker Compose locally
 1. If it is your first time setup on the machine
