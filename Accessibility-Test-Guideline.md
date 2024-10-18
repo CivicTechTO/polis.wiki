@@ -66,8 +66,10 @@ If you cannot edit the page
 - 🪓 Jump to [how to test with Axe DevTools](#Axe-DevTools)
 - 👋 Jump to [how to test with WAVE](#WAVE)
 ### Axe DevTools
+The <strong>Axe</strong> highlights issues (broken down by categories) that do not meet <strong>WCAG guidelines</strong>, and for each issue, has a link to a standalone article dedicated to the specific issue.
+
 <details>
-  <summary>(Click to expand) <strong>Axe</strong> highlights issues (broken down by categories) that do not meet <strong>WCAG guidelines</strong>, and for each issue, has a link to a standalone article dedicated to the specific issue.</summary>
+  <summary>The detailed run sheet.</summary>
   
   #### Installation
 To install, visit the respective link for the browser of your choice:
@@ -103,8 +105,9 @@ Issues are grouped by the rules that have been "violated". Each violated rule is
 </details>
 
 ### WAVE
+The <strong>WAVE</strong> browser extension is a free accessibility tool by WebAIM. <strong>WAVE</strong> provides visual feedback about accessibility by injecting icons onto the page. <strong>WAVE</strong> facilitates human evaluation and educates about accessibility issues.
 <details>
-  <summary>(Click to expand) The <strong>WAVE</strong> browser extension is a free accessibility tool by WebAIM. <strong>WAVE</strong> provides visual feedback about accessibility by injecting icons onto the page. <strong>WAVE</strong> facilitates human evaluation and educates about accessibility issues.</summary>
+  <summary>The detailed run sheet.</summary>
 
 #### Installation
 To install, visit the respective link for the browser of your choice:
