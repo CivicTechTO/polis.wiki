@@ -1,5 +1,8 @@
 # Get started
 > ℹ️ Try to follow [GitHub flow branching strategy](https://medium.com/@yanminthwin/understanding-github-flow-and-git-flow-957bc6e12220).
+
+> 🧠 Blog [GitHub Flow: A Quick 5-Step Process](https://blog.hubspot.com/website/github-flow)
+
 When you edit the code, try not to edit within our repository.
 1. You should make a fork of [the repository](https://github.com/CivicTechTO/polis).
 2. You should create a branch (based on the `default` branch `edge-civictechto`):
@@ -8,8 +11,6 @@ When you edit the code, try not to edit within our repository.
 3. Work on your code and write clear commit message so we can verify the code easily
 4. Create pull request to our `default` branch `edge-civictechto` from your repository with changelog (so we know what you did, then we can verify your changes and test the code for integration test) in case changelog is too trivial for you, leverage AIs to write it is also a good idea.
 5. Wait for review and get merged. 🎉
-
-> 🧠 Blog [GitHub Flow: A Quick 5-Step Process](https://blog.hubspot.com/website/github-flow)
 
 # Develop with Docker Compose
 Run the services with Docker Compose locally
