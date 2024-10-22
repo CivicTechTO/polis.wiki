@@ -5,15 +5,26 @@
 
 When you edit the code, try not to edit within our repository.
 1. You should make a fork of [the repository](https://github.com/CivicTechTO/polis).
-2. You should create a branch (based on the `default` branch `edge-civictechto`):
-    1. If you are fixing a bug, name the branch with `fix/issue-<issue number>-<key word of issue>` (e.g. `fix/issues-25-display-button`)
-    2. If you are adding feature described in [issues](https://github.com/CivicTechTO/polis/issues), name the branch with `feature/<key word about feature>-issue-<issue number>` (e.g. `feature/a11y-module-issue-13`)
+2. You should create a branch from the `edge` branch:
+    1. If you are fixing a bug, name the branch with `fix/issue-<issue number>-<key word of issue>` (e.g. `git checkout edge && git branch -b fix/issues-25-display-button`)
+    2. If you are adding feature described in [issues](https://github.com/CivicTechTO/polis/issues), name the branch with `feature/<key word about feature>-issue-<issue number>` (e.g. `git checkout edge && git branch -b feature/a11y-module-issue-13`)
 3. Work on your code and write clear commit message so we can verify the code easily
-4. Create pull request to our `default` branch `edge-civictechto` from your repository with changelog (so we know what you did, then we can verify your changes and test the code for integration test) in case changelog is too trivial for you, leverage AIs to write it is also a good idea.
+4. Create pull request to `edge-civictechto` branch from your repository with changelog (so we know what you did, then we can verify your changes and test the code for integration test) in case changelog is too trivial for you, leverage AIs to write it is also a good idea.
 5. Wait for review and get merged. 🎉
 
 > ℹ️ `edge` branch only accept merge from upstream, and only merge into `edge-civictechto` branch.
 > `edge-civictechto` do not accept commit, only accept merge from feature/issue/doc/`edge` other branches.
+> ```mermaid
+> graph TD
+>     A[Edit Code] --> B[Fork Repository];
+>     B --> C[Create Branch from **edge**];
+>     C -- Bug Fix --> G;
+>     C -- New Feature --> G;
+>     G[Create Pull Request to **edge-civictechto**] --> H[🎉];
+> 
+>     classDef highlight fill:#f9f,stroke:#333,stroke-width:2px;
+>     class A,H highlight;
+> ```
 
 
 # Develop with Docker Compose
