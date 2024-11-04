@@ -6,10 +6,10 @@ For team member:
 4. Set `Assignees` to yourself and change `Status` to `Todo`
 5. Change `Status` to `In Progress` and start working on it
 6. Finish or Pending
-    A. If you've finished the task, change the `Status` to `Done`
-        1. Share things you have done with us on Tuesday Hacknight
-    B. Or, if you've run into issues, change the `Status` to `Pending`
-        1. Raise the issue at the Tuesday meeting
+    > If you've finished the task, change the `Status` to `Done`
+        > - Share things you have done with us on Tuesday Hacknight
+    > Or, if you've run into issues, change the `Status` to `Pending`
+        > - Raise the issue at the Tuesday meeting
 
 For tester:
 > Pages requiring testing are:
