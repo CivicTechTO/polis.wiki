@@ -8,6 +8,7 @@ For team member:
 6. Finish or Pending
 > If you've finished the task, change the `Status` to `Done`
 > > - Share things you have done with us on Tuesday Hacknight
+
 > Or, if you've run into issues, change the `Status` to `Pending`
 > > - Raise the issue at the Tuesday meeting
 
