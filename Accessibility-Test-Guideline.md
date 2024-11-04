@@ -1,44 +1,44 @@
 ## Get started
 For team member:
 1. Read the [task list](https://github.com/orgs/CivicTechTO/projects/4/views/1)
-2. Find something is not assigned to anyone
-3. Click on title to read the detail instructions
+2. Find something that is not assigned to anyone
+3. Click on title to read the detailed instructions
 4. Set `Assignees` to yourself and change `Status` to `Todo`
 5. Change `Status` to `In Progress` and start working on it
 6. Finish or Pending
-    1. Finished working on it, change the `Status` to `Done`
+    A. If you've finished the task, change the `Status` to `Done`
         1. Share things you have done with us on Tuesday Hacknight
-    1. Or run into issue and change the `Status` to `Pending`
-        1. Raise the issue on Tuesday meeting
+    B. Or, if you've run into issues, change the `Status` to `Pending`
+        1. Raise the issue at the Tuesday meeting
 
 For tester:
-> Page need to be tested are:
+> Pages requiring testing are:
 > - [home page](https://pol.is/home)
 > - [open participation page](https://pol.is/4cvkai2ctw)
 > - [closed participation page](https://pol.is/5esrbenwxs)
 > - [report page](https://pol.is/report/r7f89nk32sjuknecjbrxp)
 > - [sign in page](https://pol.is/signin)
 
-> Three phase of testing will be carry out during the test:
-> 1. Test using automated devtool
+> The testing is completed in three phrases:
+> 1. Test using the automated devtool
 > 2. Test manually using screen reader and keyboard navigator and try to find the behavior that does not meet [Web Content Accessibility Guidelines (WCAG) standard](https://www.w3.org/TR/WCAG21/)
 > 3. Browse and review the user experience
 
 **Phase 1 Test**:
 1. Go to [Google sheet](https://docs.google.com/spreadsheets/d/176knLyqkJ0vxFMH-qtWi9J17-oJ3-ChdLQkISd59oOY/edit?gid=0#gid=0)
-2. Find a page that does not have a test report (In testing phases we also list pages need to be tested in [task list](https://github.com/orgs/CivicTechTO/projects/4/views/1) so people can assign themselves)
-3. Follow the [tutorial](#test-with-automated-accessibility-tool) to generate test result
-4. Follow the [tutorial](#A-Guide-to-add-test-results) to add the test result into the Google sheet
+2. Find a page that does not have a test report (In testing phases we also list pages that need to be tested in [task list](https://github.com/orgs/CivicTechTO/projects/4/views/1) so people can assign themselves)
+3. Follow the [tutorial](#test-with-automated-accessibility-tool) to generate test results
+4. Follow the [tutorial](#A-Guide-to-add-test-results) to add the test results into the Google sheet
 
 **Phase 2 Test**:
 1. Go to [Google sheet](https://docs.google.com/spreadsheets/d/176knLyqkJ0vxFMH-qtWi9J17-oJ3-ChdLQkISd59oOY/edit?gid=0#gid=0)
-2. Find a page that does not have a test report (In testing phases we also list pages need to be tested in [task list](https://github.com/orgs/CivicTechTO/projects/4/views/1) so people can assign themselves)
-3. 🚧 Follow the [tutorial]() to manually verify some detailed test that automated test tool may not notice
+2. Find a page that does not have a test report (In testing phases we also list pages that need to be tested in [task list](https://github.com/orgs/CivicTechTO/projects/4/views/1) so people can assign themselves)
+3. 🚧 Follow the [tutorial]() to manually verify some detailed tests that the automated test tool may not notice
 4. Follow the [tutorial](#A-Guide-to-add-test-results) to add the test result into the Google sheet
 
 **Phase 3 Test**:
 1. Go to [Google sheet](https://docs.google.com/spreadsheets/d/176knLyqkJ0vxFMH-qtWi9J17-oJ3-ChdLQkISd59oOY/edit?gid=0#gid=0)
-2. Find a page that does not have a test report (In testing phases we also list pages need to be tested in [task list](https://github.com/orgs/CivicTechTO/projects/4/views/1) so people can assign themselves)
+2. Find a page that does not have a test report (In testing phases we also list pages that need to be tested in [task list](https://github.com/orgs/CivicTechTO/projects/4/views/1) so people can assign themselves)
 3. 🚧 Follow the [UX guideline]() to check the web page behavior does not jam with perception
 4. Follow the [tutorial](#A-Guide-to-add-test-results) to add the test result into the Google sheet
 
@@ -57,9 +57,9 @@ If you cannot edit the page
 
 ### Run into trouble
 1. You are working on a task
-2. Things does not happen as expected
+2. Things do not happen as expected
 3. You are confused, looking for help
-4. Raise the problem you met in Slack or [create GitHub issue](https://github.com/CivicTechTO/polis/issues)
+4. Raise the problem in Slack or [create GitHub issue](https://github.com/CivicTechTO/polis/issues)
 
 ## Test with Automated Accessibility Tool
 `Axe DevTools` and `WAVE` are two browser extension tools we use for free automated accessibility testing.
@@ -87,7 +87,7 @@ To test the home page of `pol.is` for example
 #### Results
 The issues overview contains the total number of issues found along with a breakdown, which act as "filters" to view specific issue types or categories:
 - "Automatic Issues": Issues found during the automated scan
-- "Needs Review": Potential issues in which axe-core was not able to determine with absolute certainty were true issues. This can often occur with color contrast calculations for text over background images or complex gradients.
+- "Needs Review": Potential issues in which axe-core was not able to determine with absolute certainty what were true issues. This can often occur with color contrast calculations for text over background images or complex gradients.
 - "Best Practices": Issues that do not necessarily conform to WCAG success criterion but are industry accepted practices that improve the user experience
 
 Issues are grouped by the rules that have been "violated". Each violated rule is expandable, and contains:
@@ -99,8 +99,8 @@ Issues are grouped by the rules that have been "violated". Each violated rule is
 
 #### To report a problem
 1. Go to [Access issue log Google spreadsheet](https://docs.google.com/spreadsheets/d/176knLyqkJ0vxFMH-qtWi9J17-oJ3-ChdLQkISd59oOY/edit?gid=0#gid=0)
-2. See if the problem already exist
-3. In case problem is not recorded, refer to [the guide](#a-guide-to-add-test-results) to add the issue to the spreadsheet
+2. See if the problem already exists
+3. In case a problem is not recorded, refer to [the guide](#a-guide-to-add-test-results) to add the issue to the spreadsheet
 4. 🎉 Thank you!
 </details>
 
@@ -132,8 +132,8 @@ The Details tab gives a further breakdown of each category, allowing you to togg
 
 #### To report a problem
 1. Go to [Access issue log Google spreadsheet](https://docs.google.com/spreadsheets/d/176knLyqkJ0vxFMH-qtWi9J17-oJ3-ChdLQkISd59oOY/edit?gid=0#gid=0)
-2. See if the problem already exist
-3. In case problem is not recorded, refer to [guide to add the issue to the spreadsheet](#A-Guide-to-add-test-results)
+2. See if the problem already exists
+3. In case the problem is not recorded, refer to [guide to add the issue to the spreadsheet](#A-Guide-to-add-test-results)
 4. 🎉 Thank you!
 </details>
 
@@ -146,7 +146,7 @@ The Details tab gives a further breakdown of each category, allowing you to togg
 2. Browse through the affected elements using the `>` icon button.
 3. Go to [Google sheet](https://docs.google.com/spreadsheets/d/176knLyqkJ0vxFMH-qtWi9J17-oJ3-ChdLQkISd59oOY/edit?gid=0#gid=0)
 4. Add the nature of the issue under the "Issue title" column.
-5. Under the "Component/Area" section, add title of the affected area. This will depend on the nature of scan you perform- `Full page` or `Partial Scan`.
+5. Under the "Component/Area" section, add the title of the affected area. This will depend on the nature of the scan you perform- `Full page` or `Partial Scan`.
 6. Use the remediation guidance to describe the issue details under the Comments column.
 7. Select from the drop-down the "source" of the test.
 8. Enter the name of the affected component under the "Affected element" column.
