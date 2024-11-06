@@ -9,6 +9,7 @@ Useful links:
 🌐 [Storybook](https://github.com/CivicTechTO/polis-storybook) to accelerate frontend development  
 🗃️ [Meeting notes](https://link.civictech.ca/polis) of the polis group  
 ✨ [BotPolisCodeHelper - Poe](https://poe.com/BotPolisCodeHelper) an assistant with knowledge of the Polis codebase  
+💬 [BotPolisSeedComments - Poe](https://poe.com/BotPolisSeedComments) an assistant simulating different souls generating extremely diverse comments on a topic to stimulate human to engage in conversation  
 🔍 A demo [Polis conversation](https://pol.is/7tjrvrz3cz) ([QR code](https://drive.google.com/open?id=1sHz-lesr02rtmIJu-0nlOAvq_XsrZAiT)) to get a hand on experience with Polis  
 📹 A [YouTube demo video](https://www.youtube.com/watch?v=Aek5EDdDbds) about Polis conversation  
 🐳 The repositories for container images of our branches on [Docker Hub](https://hub.docker.com/repositories/newjerseystyle)
