@@ -8,11 +8,12 @@ The two main Practices are [Live Streaming](#Live-Streaming) and [Street Intervi
 ## Live Streaming
 This experiment is the key practice we do right at the moment.
 
-### Tasks
+### Rundown
 1. We find a meeting in [council meeting Schedule](https://secure.toronto.ca/council/#/meetingSchedule) that:
     1. Is a Committee meeting
     2. Has short agenda
 2. We setup a Polis conversation on [pol.is](https://pol.is/) and setup some seed comments to engage people.
+    1. We can use [BotPolisSeedComments - Poe](https://poe.com/BotPolisSeedComments) to setup seed comments.
 3. Announce on social media pages that we are going to have a live re-streaming for Committee meeting on YouTube with a Polis conversation and invite people to watch. (We may also invite people to propose topic but we are not going to do it right now)
 4. Use [OBS](https://obsproject.com/) to do live streaming.
     1. Connect OBS to our YouTube channel: [OBS forum thread YouTube guide](https://obsproject.com/forum/threads/guide-how-to-stream-to-youtube.4333/)
@@ -21,7 +22,13 @@ This experiment is the key practice we do right at the moment.
     2. Right click on video and select copy URL
 6. In OBS, edit the input source of media and paste the URL
 7. Create QR code for the Polis conversation URL
-8. ... 🚧 
+8. Use [visual elements in Google Drive](https://drive.google.com/file/d/1qCgMfbnZTo-wxbZfMDgxh2MZ_EBy3ANB/view?usp=sharing) with OBS make the scene look like the example live streaming:
+![](https://private-user-images.githubusercontent.com/22520563/365264219-7708dc99-aa98-4572-b7a2-99aad83a1a1c.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MzEwMDU3MDQsIm5iZiI6MTczMTAwNTQwNCwicGF0aCI6Ii8yMjUyMDU2My8zNjUyNjQyMTktNzcwOGRjOTktYWE5OC00NTcyLWI3YTItOTlhYWQ4M2ExYTFjLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDExMDclMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQxMTA3VDE4NTAwNFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTU1NWJmMzFhZDYwMjhjNjk0NTY0MTg4YmJkMzdlNzYyY2RkMWQwZDA5YjZjZDhlMWE4ODdkZDk3ZDEzMmRkMmImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.KHfrd6aOIL8OAnwKNCYyxBs87Rk7ftp9defQ-4YTizg)
+9. Use `PolisStreamingIntro.png` as scene to start live streaming before the meeting start.
+10. Announce start of live streaming on social media 📢 
+11. Put live streaming online and do moderation 🧑‍💼 
+12. End live streaming with `PolisStreamingOuttro.png` for end scene after the meeting end.
+13. Conclude the experience in live streaming following [Project closures](https://github.com/CivicTechTO/polis/wiki/Polis-in-Practice#project-closure) template for past experiments should Post in [Discussion - categories/show-and-tell](https://github.com/NewJerseyStyle/polis/discussions/categories/show-and-tell). 🧠 
 
 ## Street Interview
 📑 The [rundown sheet for the Polis on Street is in Google document](https://docs.google.com/document/d/1f2NZyzT_HAeC6h2HJt-rW5zb9t7KLzxFmsjn22a2RIw/edit?usp=sharing)
