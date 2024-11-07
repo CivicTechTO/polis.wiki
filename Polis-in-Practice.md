@@ -46,21 +46,5 @@ Other actions we should take
 
 
 # Templates
-## Project closure
-### Deliverables
-What was the goal, and what has been achieved.
-What has been done in the experiment.
-### Evaluation
-How to evaluate the result of the execution,
-how to interpret the achievement and the method to evaluate how good it is.
-
-And the result: How good do we think it is in terms of serving our goal of the experiment.
-### Lessons Learned
-Issues we found through the experiment that affects the result of evaluation,
-the factors affecting performance.
-### Opportunities for Improvement
-Proposed solution to address the issues we found through the experiment.
-### Conclusion
-Recap of the experiment, highlight the key point that may help other experiment in future
-and why some people should read this document for what valuable information in it.
-## Project plan
+🎓  The [Templates for Project closure](https://docs.google.com/document/d/1NR3DMlgBI0S8XEB8G1-c9yBllZiWXS5xGRAE_9y9rFM/edit?tab=t.0)
+🧠  The Templates for Project plan 🚧 
