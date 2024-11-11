@@ -54,8 +54,9 @@ We on rare occasions host hybrid (ask on slack if interested)
     * Teams exchange the action items to be followed up next week
 
 We have teams working on:
-1. (Polis in Practice) Apply Polis in different scenarios to foster mutual understanding
+1. ([Polis in Practice](https://github.com/CivicTechTO/polis/wiki/Polis-in-Practice)) Apply Polis in different scenarios to foster mutual understanding
 2. Improve Polis in tech stack and user experience
+    1. [A11y test get started](https://docs.google.com/presentation/d/16zhjkmr-Z2VHQllkTR81zHHKYfbb534xs-U9LmwGsN0/edit#slide=id.g313d40e8f59_0_151)
 
 We chat between meetings on the CivicTechTO Slack
 * [Sign up](https://link.civictech.ca/chat) and join the [#polis channel](https://app.slack.com/client/T04TJ34BU/C07167VPT7S)
