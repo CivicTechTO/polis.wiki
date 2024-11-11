@@ -1,3 +1,4 @@
+If you love image and slide structure: A [Get started in Google slide](https://docs.google.com/presentation/d/16zhjkmr-Z2VHQllkTR81zHHKYfbb534xs-U9LmwGsN0)
 ## Get started
 For team member:
 1. Read the [task list](https://github.com/orgs/CivicTechTO/projects/4/views/1)
