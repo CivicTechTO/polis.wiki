@@ -158,7 +158,15 @@ The Details tab gives a further breakdown of each category, allowing you to togg
 ## screen reader / keyboard navi tool
 
 ## UX
-> all content should be easy to understand (UX) also a part of Accessibility
+> All content should be easy to understand.
+
+To enable testers of different level in participating the UX Accessibility evaluation, we uses a whiteboard to collect opinions from users and experts.
+1. A whiteboard containing screen shots of the pages of our latest polis version should be provided.
+    1. 🚧 Where is the whiteboard?
+2. Edit whiteboard for feedback in UX from ordinary users, and experts besides of the screenshots.
+3. Analysis and organize the notes in the whiteboard and build tickets/GitHub issues for development.
+    1. 🚧 When or under what condition, who is going to, and how to analysis and organize the notes?
+
 
 ## Resources
 
