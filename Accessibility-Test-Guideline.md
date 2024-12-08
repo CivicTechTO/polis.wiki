@@ -162,10 +162,10 @@ The Details tab gives a further breakdown of each category, allowing you to togg
 
 To enable testers of different level in participating the UX Accessibility evaluation, we uses a whiteboard to collect opinions from users and experts.
 1. A whiteboard containing screen shots of the pages of our latest polis version should be provided.
-    1. 🚧 Where is the whiteboard?
+    [Figjam for Whiteboarding](https://www.figma.com/board/jH5Yf09FO48TKUnLmC7p6b/POLIS-AUDIT-UI%2FUX?node-id=0-1&t=1CtnkDdqgNxwaqV2-1)
 2. Edit whiteboard for feedback in UX from ordinary users, and experts besides of the screenshots.
 3. Analysis and organize the notes in the whiteboard and build tickets/GitHub issues for development.
-    1. 🚧 When or under what condition, who is going to, and how to analysis and organize the notes?
+    Analysis will occur as a group and the notes will be synthesized.
 
 
 ## Resources
