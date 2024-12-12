@@ -236,7 +236,7 @@ Introduction to Web Accessibility:
 * [Introduction by Google developers](https://web.dev/accessibility#new-to-accessibility)
 * [Introduction by WebAIM organization](https://webaim.org/intro/)
 * [Over-simplified checklist for accessibility](https://www.w3.org/WAI/test-evaluate/preliminary/)
-* [a11y community resource center]https://www.a11yproject.com/
+* [a11y community resource center]https://www.a11yproject.com/)
 * [Guides by UK government](https://design-system.service.gov.uk/get-started/)
 
 This section provides links to valuable resources for web accessibility:
