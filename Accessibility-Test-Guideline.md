@@ -166,6 +166,7 @@ The Details tab gives a further breakdown of each category, allowing you to togg
 
 <details>
   <summary>The Test Cases.</summary>
+
 ### 1. Keyboard Navigation:
 
 * **Tab Navigation:**
@@ -230,6 +231,14 @@ To enable testers of different level in participating the UX Accessibility evalu
 
 ## Resources
 
+Introduction to Web Accessibility:
+
+* [Introduction by Google developers](https://web.dev/accessibility#new-to-accessibility)
+* [Introduction by WebAIM organization](https://webaim.org/intro/)
+* [Over-simplified checklist for accessibility](https://www.w3.org/WAI/test-evaluate/preliminary/)
+* [a11y community resource center]https://www.a11yproject.com/
+* [Guides by UK government](https://design-system.service.gov.uk/get-started/)
+
 This section provides links to valuable resources for web accessibility:
 
 * **WebAIM Tutorial and Examples:** [https://webaim.org/resources/quickref/](https://webaim.org/resources/quickref/) - Examples and tutorials on web accessibility best practices.
@@ -238,7 +247,7 @@ This section provides links to valuable resources for web accessibility:
 * **Mozilla Developer Network (MDN) - Web Accessibility:** [https://developer.mozilla.org/en-US/docs/Web/Accessibility](https://developer.mozilla.org/en-US/docs/Web/Accessibility) - Comprehensive documentation on web accessibility from Mozilla.
 * **Highcharts:** [http://highcharts.com](http://highcharts.com) - A charting library with built-in accessibility features, including keyboard navigation, screen reader support, and options for high contrast themes.
 
-Resources for UX review:
+Resources for how to... UX review:
 
 * **Screen reader best practice**: [Screen reader user experience best practices](https://www.komododigital.co.uk/insights/screen-reader-user-experience-best-practices/)
 * **Color blindness in user interface**: [https://uxdesign.cc/color-blindness-in-user-interfaces-66c27331b858](https://uxdesign.cc/color-blindness-in-user-interfaces-66c27331b858)
