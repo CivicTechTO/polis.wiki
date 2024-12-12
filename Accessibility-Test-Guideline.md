@@ -41,7 +41,7 @@ For tester:
 **Phase 3 Test**:
 1. Visit [Figjam for Whiteboarding](https://www.figma.com/board/jH5Yf09FO48TKUnLmC7p6b/POLIS-AUDIT-UI%2FUX?node-id=0-1&t=1CtnkDdqgNxwaqV2-1)
 2. Edit whiteboard for feedback in UX from ordinary users, and experts besides of the screenshots.
-3. Follow the [UX guideline]() to check the web page behavior does not jam with perception
+3. Follow the [guideline](#UX-Accessibility) to check the web page behavior does not jam with perception
 4. Follow the [tutorial](#A-Guide-to-add-test-results) to add the test result into the Google sheet
 
 **Phase 4**:
@@ -155,7 +155,66 @@ The Details tab gives a further breakdown of each category, allowing you to togg
 9. Lastly, enter your name under the "Identified by" column.
 10. And wait to get credited 🎉 
 
-## screen reader / keyboard navi tool
+## screen reader & keyboards
+**Tools:**
+* [NVDA](https://www.nvaccess.org/download/) (recommended) - Free
+* [JAWS](https://support.freedomscientific.com/Downloads/JAWS) (if available) - USD$85/home license
+* Browser Developer Tools (for inspecting elements and focus)
+* Automated Accessibility Testing Tools ([Axe](https://www.deque.com/axe-devtools-accessibility-testing/), [WAVE](https://wave.webaim.org), [Lighthouse](https://chromewebstore.google.com/detail/lighthouse/blipmdconlkpinefehnmjammfjpmpbjk) - Note limitations)
+
+> **Testing Focus:** Keyboard Navigation and Screen Reader Compatibility
+
+<details>
+  <summary>The Test Cases.</summary>
+### 1. Keyboard Navigation:
+
+* **Tab Navigation:**
+    * Verify all interactive elements (buttons, links, form fields, etc.) are reachable using the Tab key.  Follow visual sequence where possible. Note any discrepancies.
+    * Confirm the presence of a clear focus indicator ([WCAG 2.4.7](https://www.digitala11y.com/focus-visible-understanding-sc-2-4-7/)) on each element as it receives focus. The indicator should have sufficient contrast (3:1 or higher).  Note any missing or insufficient focus indicators.
+    * Check for any elements skipped during tab navigation (e.g., `<a>` tags without `href` attributes).
+    * Verify tabbing order aligns with logical reading order.
+* **Spacebar and Arrow Keys:** Test functionality of Spacebar and Arrow keys where appropriate (e.g., navigating within menus, selecting radio buttons/checkboxes).
+* **Enter Key:** Verify Enter key activates interactive elements (buttons, links, form submissions).
+
+### 2. Screen Reader Compatibility (using NVDA primarily):
+
+* **Headings:**
+    * Ensure all headings (`<h1>` to `<h6>`) are used [semantically ](https://web.dev/learn/html/semantic-html)and reflect the page structure.
+    * Verify screen reader announces headings correctly and in a logical order.
+    * Check for any non-heading elements incorrectly identified as headings by the screen reader.
+* **Links and Buttons:**
+    * Confirm screen reader announces links and buttons with descriptive text.
+    * Verify `<a>` tags used for navigation have `href` attributes; use `<button>` elements for interactive actions within the page.  Confirm consistent usage.
+* **Form Fields:**
+    * Ensure all form fields have associated `<label>` elements for clear identification.
+    * Verify screen reader announces labels and input field types correctly.
+    * Test error handling with screen reader to ensure error messages are conveyed accessibly.
+    * Confirm character limits on text inputs are announced to screen reader users.  Test character limit warnings are accessible.
+    * Placeholder text should not be used as a replacement for labels.
+* **Images and Graphics:**
+    * Verify all informative images have appropriate alternative text (`alt` attribute) conveying their meaning.  Decorative images should have empty `alt` attributes (`alt=""`).
+    * Test complex graphics (charts, diagrams) for screen reader accessibility (refer to previous meeting notes with Solomon).
+* **Dynamic Content:**
+    * Ensure all changes to the page content (e.g., loading new information, form validation errors) are announced to screen reader users.
+    * Verify screen reader announces relevant information when focus changes (e.g., input field descriptions).
+* **Voice Recognition:** Test page functionality using voice recognition software to ensure compatibility and identify potential breakpoints.
+
+### 3. Visual Checks:
+
+* **Color Contrast:** Check for sufficient color contrast between text and background elements, especially for interactive elements and important information. Consider users with low vision.
+* **Visual Cues:** Ensure interactive elements have clear visual cues (e.g., hover effects, focus indicators) to indicate their interactivity.
+
+### 4. General Usability:
+
+* **Error Handling:** Test error messages for clarity and accessibility.
+* **Cognitive Load:** Consider users who may be easily distracted. Ensure clear and concise language, consistent navigation, and helpful cues to prevent users from getting lost.
+
+### To report a problem
+1. Go to [Access issue log Google spreadsheet](https://docs.google.com/spreadsheets/d/176knLyqkJ0vxFMH-qtWi9J17-oJ3-ChdLQkISd59oOY/edit?gid=0#gid=0)
+2. See if the problem already exists
+3. In case the problem is not recorded, refer to [guide to add the issue to the spreadsheet](#A-Guide-to-add-test-results)
+4. 🎉 Thank you!
+</details>
 
 ## UX Accessibility
 > ℹ️ All content should be easy to understand.
