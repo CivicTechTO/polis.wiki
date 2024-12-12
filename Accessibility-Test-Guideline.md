@@ -35,20 +35,20 @@ For tester:
 **Phase 2 Test**:
 1. Go to [Google sheet](https://docs.google.com/spreadsheets/d/176knLyqkJ0vxFMH-qtWi9J17-oJ3-ChdLQkISd59oOY/edit?gid=0#gid=0)
 2. Find a page that does not have a test report (In testing phases we also list pages that need to be tested in [task list](https://github.com/orgs/CivicTechTO/projects/4/views/1) so people can assign themselves)
-3. 🚧 Follow the [tutorial]() to manually verify some detailed tests that the automated test tool may not notice
+3. 🚧 Follow the [tutorial](#UX-Accessibility) to manually verify some detailed tests that the automated test tool may not notice
 4. Follow the [tutorial](#A-Guide-to-add-test-results) to add the test result into the Google sheet
 
 **Phase 3 Test**:
-1. Go to [Google sheet](https://docs.google.com/spreadsheets/d/176knLyqkJ0vxFMH-qtWi9J17-oJ3-ChdLQkISd59oOY/edit?gid=0#gid=0)
-2. Find a page that does not have a test report (In testing phases we also list pages that need to be tested in [task list](https://github.com/orgs/CivicTechTO/projects/4/views/1) so people can assign themselves)
-3. 🚧 Follow the [UX guideline]() to check the web page behavior does not jam with perception
+1. Visit [Figjam for Whiteboarding](https://www.figma.com/board/jH5Yf09FO48TKUnLmC7p6b/POLIS-AUDIT-UI%2FUX?node-id=0-1&t=1CtnkDdqgNxwaqV2-1)
+2. Edit whiteboard for feedback in UX from ordinary users, and experts besides of the screenshots.
+3. Follow the [UX guideline]() to check the web page behavior does not jam with perception
 4. Follow the [tutorial](#A-Guide-to-add-test-results) to add the test result into the Google sheet
 
 **Phase 4**:
 1. Go to [Google sheet](https://docs.google.com/spreadsheets/d/176knLyqkJ0vxFMH-qtWi9J17-oJ3-ChdLQkISd59oOY/edit?gid=0#gid=0)
 2. 🚧 Follow sth to convert all issues recorded into GitHub issues on [issue page](https://github.com/CivicTechTO/polis/issues) so developers can follow up
 
-## Troubleshoot
+## Troubleshoot 🛠️ 
 ### Mistake in this Guideline
 If you can find the edit button on this page
 - Refine the guideline for performing Accessibility Testing
@@ -63,7 +63,7 @@ If you cannot edit the page
 3. You are confused, looking for help
 4. Raise the problem in Slack or [create GitHub issue](https://github.com/CivicTechTO/polis/issues)
 
-## Test with Automated Accessibility Tool
+## Test with Automated Accessibility Tool 🧰 
 `Axe DevTools` and `WAVE` are two browser extension tools we use for free automated accessibility testing.
 - 🪓 Jump to [how to test with Axe DevTools](#Axe-DevTools)
 - 👋 Jump to [how to test with WAVE](#WAVE)
@@ -142,7 +142,7 @@ The Details tab gives a further breakdown of each category, allowing you to togg
 ### Accessibility Insights
 🚧 To be added
 
-## A Guide to add test results
+## A Guide to add test results ☁️ 
 ### Axe
 1. In the extension, click on the `Highlight` button, it will toggle a highlight around the affected element(s).
 2. Browse through the affected elements using the `>` icon button.
@@ -157,8 +157,8 @@ The Details tab gives a further breakdown of each category, allowing you to togg
 
 ## screen reader / keyboard navi tool
 
-## UX
-> All content should be easy to understand.
+## UX Accessibility 👩‍🦯
+> ℹ️ All content should be easy to understand.
 
 To enable testers of different level in participating the UX Accessibility evaluation, we uses a whiteboard to collect opinions from users and experts.
 1. A whiteboard containing screen shots of the pages of our latest polis version should be provided.
@@ -167,8 +167,9 @@ To enable testers of different level in participating the UX Accessibility evalu
 3. Analysis and organize the notes in the whiteboard and build tickets/GitHub issues for development.
     Analysis will occur as a group and the notes will be synthesized.
 
+🔑 If you are not familier with UX Accessibility evaluation, here are some [key criteria](https://docs.google.com/document/d/1xWT8x7S0LaMmsxgZrNjOk789VwW353JG/edit?usp=drive_link&ouid=109692055720292476690&rtpof=true&sd=true)
 
-## Resources
+## Resources 🔗 
 
 This section provides links to valuable resources for web accessibility:
 
