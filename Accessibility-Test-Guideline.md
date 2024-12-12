@@ -35,7 +35,7 @@ For tester:
 **Phase 2 Test**:
 1. Go to [Google sheet](https://docs.google.com/spreadsheets/d/176knLyqkJ0vxFMH-qtWi9J17-oJ3-ChdLQkISd59oOY/edit?gid=0#gid=0)
 2. Find a page that does not have a test report (In testing phases we also list pages that need to be tested in [task list](https://github.com/orgs/CivicTechTO/projects/4/views/1) so people can assign themselves)
-3. 🚧 Follow the [tutorial](#UX-Accessibility) to manually verify some detailed tests that the automated test tool may not notice
+3. Follow the [tutorial](#screen-reader-&-keyboards) to manually verify some detailed tests that the automated test tool may not notice
 4. Follow the [tutorial](#A-Guide-to-add-test-results) to add the test result into the Google sheet
 
 **Phase 3 Test**:
