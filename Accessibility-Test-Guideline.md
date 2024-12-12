@@ -35,7 +35,7 @@ For tester:
 **Phase 2 Test**:
 1. Go to [Google sheet](https://docs.google.com/spreadsheets/d/176knLyqkJ0vxFMH-qtWi9J17-oJ3-ChdLQkISd59oOY/edit?gid=0#gid=0)
 2. Find a page that does not have a test report (In testing phases we also list pages that need to be tested in [task list](https://github.com/orgs/CivicTechTO/projects/4/views/1) so people can assign themselves)
-3. Follow the [tutorial](#screen-reader-&-keyboards) to manually verify some detailed tests that the automated test tool may not notice
+3. Follow the [tutorial](#screen-reader--keyboards) to manually verify some detailed tests that the automated test tool may not notice
 4. Follow the [tutorial](#A-Guide-to-add-test-results) to add the test result into the Google sheet
 
 **Phase 3 Test**:
@@ -46,7 +46,7 @@ For tester:
 
 **Phase 4**:
 1. Go to [Google sheet](https://docs.google.com/spreadsheets/d/176knLyqkJ0vxFMH-qtWi9J17-oJ3-ChdLQkISd59oOY/edit?gid=0#gid=0)
-2. 🚧 Follow sth to convert all issues recorded into GitHub issues on [issue page](https://github.com/CivicTechTO/polis/issues) so developers can follow up
+2. Follow [tutorial](#guide-to-convert-test-results) to convert all issues recorded into GitHub issues on [issue page](https://github.com/CivicTechTO/polis/issues) so developers can follow up
 
 ## Troubleshoot 🛠️ 
 ### Mistake in this Guideline
@@ -139,9 +139,6 @@ The Details tab gives a further breakdown of each category, allowing you to togg
 4. 🎉 Thank you!
 </details>
 
-### Accessibility Insights
-🚧 To be added
-
 ## A Guide to add test results
 ### Axe
 1. In the extension, click on the `Highlight` button, it will toggle a highlight around the affected element(s).
@@ -154,6 +151,45 @@ The Details tab gives a further breakdown of each category, allowing you to togg
 8. Enter the name of the affected component under the "Affected element" column.
 9. Lastly, enter your name under the "Identified by" column.
 10. And wait to get credited 🎉 
+
+## Guide to convert test results
+1. Go to [Access issue log Google spreadsheet](https://docs.google.com/spreadsheets/d/176knLyqkJ0vxFMH-qtWi9J17-oJ3-ChdLQkISd59oOY/edit?gid=0#gid=0) and download the document.
+2. Remove problems that are already listed in the [GitHub issues](https://github.com/CivicTechTO/polis/issues)
+3. Share the document with Gemini (Google's powerful AI) and ask it to write issue statement for each of the problem for our GitHub repository with a `title` and a `Statement`.
+4. Copy each of the issues
+5. 🎉 Thank you!
+
+<details>
+    <summary>Example prompt for Gemini</summary>
+
+```
+The attached file contains a list of accessibility problem we found in our test. Now we need to convert it into GitHub issues and report to developers. Your job is to format the issue statement according to following example.
+---
+**Description:**
+
+The group and statement selection buttons on the participation page should have the `tablist` role to ensure keyboard navigability.  Currently, they are not properly structured for keyboard users.
+
+**Steps to Reproduce:**
+
+1. Navigate to the participation page (e.g. `https://pol.is/4cvkai2ctw`)
+2. Attempt to navigate the button groups using only the keyboard.
+
+**Expected Behavior:**
+
+The button groups should be keyboard navigable.
+
+**Actual Behavior:**
+
+The button groups are not properly structured for keyboard navigation.
+
+**Component/Area:** Participation page
+
+**Source:** Other
+
+**Affected Elements:** button groups
+```
+
+</details>
 
 ## screen reader & keyboards
 **Tools:**
