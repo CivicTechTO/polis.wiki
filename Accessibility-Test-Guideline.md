@@ -178,3 +178,13 @@ This section provides links to valuable resources for web accessibility:
 * **WCAG Success Criteria (AA/AAA):**  [https://www.w3.org/TR/WCAG21/](https://www.w3.org/TR/WCAG21/) - The Web Content Accessibility Guidelines; defines success criteria for accessible web content.
 * **Mozilla Developer Network (MDN) - Web Accessibility:** [https://developer.mozilla.org/en-US/docs/Web/Accessibility](https://developer.mozilla.org/en-US/docs/Web/Accessibility) - Comprehensive documentation on web accessibility from Mozilla.
 * **Highcharts:** [http://highcharts.com](http://highcharts.com) - A charting library with built-in accessibility features, including keyboard navigation, screen reader support, and options for high contrast themes.
+
+Resources for UX review:
+
+* **Screen reader best practice**: [Screen reader user experience best practices](https://www.komododigital.co.uk/insights/screen-reader-user-experience-best-practices/)
+* **Color blindness in user interface**: [https://uxdesign.cc/color-blindness-in-user-interfaces-66c27331b858](https://uxdesign.cc/color-blindness-in-user-interfaces-66c27331b858)
+    * Color contrast check on Adobe Photoshop accessibility
+    * More contrast on design
+* **Testing voice over on different devices**: [Assistive technology](https://bbc.github.io/accessibility-news-and-you/assistive-technology/testing.html#how-to-test-with-at)
+* **WCAG checker**: [Generic WCAG Testing Free Site Scan](https://www.audioeye.com/lp/wcag-web-compliance/?utm_adgroup=WCAG-Accessibility-Check&utm_source=google&utm_medium=paidsearch&utm_campaign=Generic-WCAG-Testing-Free-Site-Scan-97F&utm_term=w3c%20accessibility%20checker&utm_content=scanner-audioeye&hsa_acc=3628656526&hsa_cam=20558467141&hsa_grp=153731295779&hsa_ad=674017683507&hsa_src=g&hsa_tgt=kwd-298247978085&hsa_kw=w3c%20accessibility%20checker&hsa_mt=b&hsa_net=adwords&hsa_ver=3&gad_source=1&gclid=Cj0KCQjwgrO4BhC2ARIsAKQ7zUn4UF2aXRmDQZPsM7ZDcJlhD8Sqxw9pPM3ZRXevoMuBwVirV8_QpeYaArw4EALw_wc)
+* **A11y on Apple**: [https://support.apple.com/en-gb/accessibility](https://support.apple.com/en-gb/accessibility)
