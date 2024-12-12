@@ -63,7 +63,7 @@ If you cannot edit the page
 3. You are confused, looking for help
 4. Raise the problem in Slack or [create GitHub issue](https://github.com/CivicTechTO/polis/issues)
 
-## Test with Automated Accessibility Tool 🧰 
+## Test with Automated Accessibility Tool
 `Axe DevTools` and `WAVE` are two browser extension tools we use for free automated accessibility testing.
 - 🪓 Jump to [how to test with Axe DevTools](#Axe-DevTools)
 - 👋 Jump to [how to test with WAVE](#WAVE)
@@ -142,7 +142,7 @@ The Details tab gives a further breakdown of each category, allowing you to togg
 ### Accessibility Insights
 🚧 To be added
 
-## A Guide to add test results ☁️ 
+## A Guide to add test results
 ### Axe
 1. In the extension, click on the `Highlight` button, it will toggle a highlight around the affected element(s).
 2. Browse through the affected elements using the `>` icon button.
@@ -157,7 +157,7 @@ The Details tab gives a further breakdown of each category, allowing you to togg
 
 ## screen reader / keyboard navi tool
 
-## UX Accessibility 👩‍🦯
+## UX Accessibility
 > ℹ️ All content should be easy to understand.
 
 To enable testers of different level in participating the UX Accessibility evaluation, we uses a whiteboard to collect opinions from users and experts.
@@ -169,7 +169,7 @@ To enable testers of different level in participating the UX Accessibility evalu
 
 🔑 If you are not familier with UX Accessibility evaluation, here are some [key criteria](https://docs.google.com/document/d/1xWT8x7S0LaMmsxgZrNjOk789VwW353JG/edit?usp=drive_link&ouid=109692055720292476690&rtpof=true&sd=true)
 
-## Resources 🔗 
+## Resources
 
 This section provides links to valuable resources for web accessibility:
 
