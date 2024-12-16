@@ -19,8 +19,8 @@ Useful links:
 📹 [Blog](https://github.com/NewJerseyStyle/polis/discussions/categories/show-and-tell)  
 👨‍🏫 [Blog HOW-TO](Polis-in-Practice)  
 💻 [Deployment HOW-TO](Deployment)  
-👨‍💻 [Developer getting started](Development)
-🔍 [Review PR HOW-TO](%5BHandbook%5D-Reviewing-Pull-Request)
+👨‍💻 [Developer getting started](Development)  
+🔍 [Review PR HOW-TO](%5BHandbook%5D-Reviewing-Pull-Request)  
 
 # If you...
 * have an idea about using polis for something!
