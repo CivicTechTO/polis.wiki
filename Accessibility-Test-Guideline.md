@@ -192,6 +192,8 @@ The button groups are not properly structured for keyboard navigation.
 </details>
 
 ## screen reader & keyboards
+ℹ️ If you are using Mac, try your screen reader tutorial and then use a screen reader to access a website (e.g. Canadian Tire) to understand how the software is used. This will be helpful for you to identify accessibility issues using screen read and keyboard navigation tools.
+
 **Tools:**
 * [NVDA](https://www.nvaccess.org/download/) (recommended) - Free
 * [JAWS](https://support.freedomscientific.com/Downloads/JAWS) (if available) - USD$85/home license
