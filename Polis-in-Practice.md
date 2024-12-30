@@ -46,5 +46,5 @@ Other actions we should take
 
 
 # Templates
-🎓  The [Templates for Project closure](https://docs.google.com/document/d/1NR3DMlgBI0S8XEB8G1-c9yBllZiWXS5xGRAE_9y9rFM/edit?tab=t.0)
-🧠  The Templates for Project plan 🚧 
+🎓  The [Templates for Project closure](https://docs.google.com/document/d/1NR3DMlgBI0S8XEB8G1-c9yBllZiWXS5xGRAE_9y9rFM/edit?tab=t.0)  
+🧠  The [Templates for Project plan](https://docs.google.com/document/d/1p2Rg_sYSzSGt1sxFAvFf6mVipNvyhWBZxjDlp2aPIFY/edit?usp=sharing)  
