@@ -41,9 +41,9 @@ Polis is a good engagement tool for large-scale, open-ended feedback gathering.
 ## Communication
 We host in-person meetings every Tuesday at [CivicTechTO hacknights](https://civictech.ca/)
 .
-We on rare occasions host hybrid (ask on slack if interested)
+We host hybrid in parallel to the hacknights every Tuesday.
 .
-* In hacknight, we will have:
+* In hacknight around 8pm, we will have:
   * Short introduction of attending members
   * Stand-up meeting
     * Report progresses since last hacknight
@@ -54,13 +54,22 @@ We on rare occasions host hybrid (ask on slack if interested)
     * Teams exchange the summary of the night
     * Teams exchange the action items to be followed up next week
 
-We have teams working on:
-1. ([Polis in Practice](https://github.com/CivicTechTO/polis/wiki/Polis-in-Practice)) Apply Polis in different scenarios to foster mutual understanding
-2. Improve Polis in tech stack and user experience
-    1. [A11y test get started](https://docs.google.com/presentation/d/16zhjkmr-Z2VHQllkTR81zHHKYfbb534xs-U9LmwGsN0/edit#slide=id.g313d40e8f59_0_151)
-
 We chat between meetings on the CivicTechTO Slack
 * [Sign up](https://link.civictech.ca/chat) and join the [#polis channel](https://app.slack.com/client/T04TJ34BU/C07167VPT7S)
+
+### Facilitator
+In case you are playing our facilitator role this month, here are a run down for your reference:
+* Monday:
+  * Ask everyone about what they are doing and see if they need any resources for help on whatever they are doing.
+  * Share the updates in slack channel to help each of our member to know what others have been doing.
+* Tuesday:
+  * Invite people to propose agenda items for the hacknight meeting.
+  * Host the meeting with the [flow for your reference](#Communication).
+  * Help participants to write the meeting notes.
+* Wednesday:
+  * Leverage AI to generate the summary of meeting notes ([prompts you can copy](https://docs.google.com/spreadsheets/d/1_nkgcePh9Atb8IsOOyUqSmTLHwA_mzCUdU60Mgu6IbM/edit?gid=0#gid=0)) edit and post to slack channel `#polis`.
+  * Based on the meeting notes, identify action items of each member and follow up on next Monday.
+  * Based on the goal, GitHub issues and meeting notes to identify potential action items that has been overlooked by others and post the action items in slack (e.g. `Here are some orphan tasks waiting for developer to adopt: ...`).
 
 ## Methodology
 Agile development based weekly iterative development.
