@@ -70,6 +70,7 @@ In case you are playing our facilitator role this month, here are a run down for
   * Leverage AI to generate the summary of meeting notes ([prompts you can copy](https://docs.google.com/spreadsheets/d/1_nkgcePh9Atb8IsOOyUqSmTLHwA_mzCUdU60Mgu6IbM/edit?gid=0#gid=0)) edit and post to slack channel `#polis`.
   * Based on the meeting notes, identify action items of each member and follow up on next Monday.
   * Based on the goal, GitHub issues and meeting notes to identify potential action items that has been overlooked by others and post the action items in slack (e.g. `Here are some orphan tasks waiting for developer to adopt: ...`).
+    * Rank the action items (prioritize them) based on how easy can they be done by others (e.g. Is there any information needed to resolve the issue is missing? Do knowledge needed in order to resolve the issue? If so, tag them for input. Else all the contribution needed is to execute, then post in Slack and ask for assignee on the task! 🎉 )
 
 ## Methodology
 Agile development based weekly iterative development.
