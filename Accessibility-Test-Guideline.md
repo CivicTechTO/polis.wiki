@@ -280,6 +280,7 @@ Introduction to Web Accessibility:
 This section provides links to valuable resources for web accessibility:
 
 * **WebAIM Tutorial and Examples:** [https://webaim.org/resources/quickref/](https://webaim.org/resources/quickref/) - Examples and tutorials on web accessibility best practices.
+* **Accessible Website Gallery:** [AAA11Y.com](https://www.aaa11y.com/en/) - A gallery site introducing wonderfully designed websites that support web accessibility.
 * **Chartability:** [https://chartability.github.io/POUR-CAF/](https://chartability.github.io/POUR-CAF/) - A workflow and framework for evaluating the accessibility of data visualizations, systems, and interfaces.
 * **WCAG Success Criteria (AA/AAA):**  [https://www.w3.org/TR/WCAG21/](https://www.w3.org/TR/WCAG21/) - The Web Content Accessibility Guidelines; defines success criteria for accessible web content.
 * **Mozilla Developer Network (MDN) - Web Accessibility:** [https://developer.mozilla.org/en-US/docs/Web/Accessibility](https://developer.mozilla.org/en-US/docs/Web/Accessibility) - Comprehensive documentation on web accessibility from Mozilla.
