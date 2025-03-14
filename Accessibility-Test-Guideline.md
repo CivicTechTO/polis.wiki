@@ -65,8 +65,11 @@ If you cannot edit the page
 
 ## Test with Automated Accessibility Tool
 `Axe DevTools` and `WAVE` are two browser extension tools we use for free automated accessibility testing.
+- 🥇 Jump to [Accessibility Insights for Web](#Accessibility-Insights-for-Web)
 - 🪓 Jump to [how to test with Axe DevTools](#Axe-DevTools)
 - 👋 Jump to [how to test with WAVE](#WAVE)
+### Accessibility Insights for Web
+Follow the tutorial of Accessibility Insights for Web starting from [FastPass](https://accessibilityinsights.io/docs/web/getstarted/fastpass/) all the way down to [Assessment](https://accessibilityinsights.io/docs/web/getstarted/assessment/), it is a Axe with Wizard guiding you on every step with extra tips.
 ### Axe DevTools
 The <strong>Axe</strong> highlights issues (broken down by categories) that do not meet <strong>WCAG guidelines</strong>, and for each issue, has a link to a standalone article dedicated to the specific issue.
 
