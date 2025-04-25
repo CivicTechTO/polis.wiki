@@ -30,7 +30,7 @@ Useful links:
   * And share your progress 💖 
 * are using polis or working on polis 👷 
   * [Join us in slack! Yet better join us in person](#Communication) 😃 
-  * Join [Discord Polis user group](https://discord.gg/rCJewTQH) is also good 👍 
+  * Join [Discord Polis user group](https://discord.com/invite/wFWB8kzQpP) is also good 👍 
 * hate polis because you had bad experience with it 😢 
   * [Tell us to add it on todo list](#Communication) and help us recruit some helpers to fix it 🚧 
 
