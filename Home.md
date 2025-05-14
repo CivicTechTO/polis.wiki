@@ -1,13 +1,13 @@
-Welcome to the polis wiki maintained by Civic Tech Toronto Polis group!
+Welcome to the Polis wiki maintained by Civic Tech Toronto Polis group!
 
-# About polis
-Polis is a tool aim to connect people through the internet and encourage individual efforts that contribute to the overall well-being of our society. This is in direct contrast to the harmful and unproductive nature of some social media platforms.
+# About Polis
+Polis is a tool designed to build consensus. It connects people through the internet and encourages individual to communicate constructively, which ultimately contributes to the overall well-being of our democratic society. This is in direct contrast to the harmful and unproductive nature of some social media platforms.
 
 Useful links:  
 🚀 [Polis](https://pol.is/) official website and hosting  
-🔗 Our [polis repository on GitHub](https://github.com/CivicTechTO/polis)  
+🔗 Our [Polis repository on GitHub](https://github.com/CivicTechTO/polis)  
 🌐 [Storybook](https://github.com/CivicTechTO/polis-storybook) to accelerate frontend development  
-🗃️ [Meeting notes](https://link.civictech.ca/polis) of the polis group  
+🗃️ [Meeting notes](https://link.civictech.ca/polis) of the Polis group  
 ✨ [BotPolisCodeHelper - Poe](https://poe.com/BotPolisCodeHelper) an assistant with knowledge of the Polis codebase  
 💬 [BotPolisSeedComments - Poe](https://poe.com/BotPolisSeedComments) an assistant simulating different souls generating extremely diverse comments on a topic to stimulate human to engage in conversation  
 🔍 A demo [Polis conversation](https://pol.is/7tjrvrz3cz) ([QR code](https://drive.google.com/open?id=1sHz-lesr02rtmIJu-0nlOAvq_XsrZAiT)) to get a hand on experience with Polis  
@@ -23,15 +23,15 @@ Useful links:
 🔍 [Review PR HOW-TO](%5BHandbook%5D-Reviewing-Pull-Request)  
 
 # If you...
-* have an idea about using polis for something!
+* have an idea about using Polis for something!
   * [Tell us](#Communication) and do it together 🔥 
-* think you can do something to polis 🔧 
+* think you can do something to Polis 🔧 
   * [Tell us](#Communication) and open issues and do whatever you want!
   * And share your progress 💖 
-* are using polis or working on polis 👷 
+* are using Polis or working on Polis 👷 
   * [Join us in slack! Yet better join us in person](#Communication) 😃 
   * Join [Discord Polis user group](https://discord.com/invite/wFWB8kzQpP) is also good 👍 
-* hate polis because you had bad experience with it 😢 
+* hate Polis because you had bad experience with it 😢 
   * [Tell us to add it on todo list](#Communication) and help us recruit some helpers to fix it 🚧 
 
 # About us
