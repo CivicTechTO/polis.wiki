@@ -1,18 +1,17 @@
-Welcome to the Polis wiki maintained by Civic Tech Toronto Polis group!
+Welcome to the Polis wiki maintained by Civic Tech Toronto Polis breakout!
+
+> ℹ️ This repo has archived, we have migrated to [Chorus](https://github.com/choruslabs/chorus)
 
 # About Polis
 Polis is a tool designed to build consensus. It connects people through the internet and encourages individual to communicate constructively, which ultimately contributes to the overall well-being of our democratic society. This is in direct contrast to the harmful and unproductive nature of some social media platforms.
 
 Useful links:  
 🚀 [Polis](https://pol.is/) official website and hosting  
-🔗 Our [Polis repository on GitHub](https://github.com/CivicTechTO/polis)  
+🔗 Our [Polis alternative on GitHub: Chorus](https://github.com/choruslabs/chorus)
 🌐 [Storybook](https://github.com/CivicTechTO/polis-storybook) to accelerate frontend development  
 🗃️ [Meeting notes](https://link.civictech.ca/polis) of the Polis group  
-✨ [BotPolisCodeHelper - Poe](https://poe.com/BotPolisCodeHelper) an assistant with knowledge of the Polis codebase  
 💬 [BotPolisSeedComments - Poe](https://poe.com/BotPolisSeedComments) an assistant simulating different souls generating extremely diverse comments on a topic to stimulate human to engage in conversation  
-🔍 A demo [Polis conversation](https://pol.is/7tjrvrz3cz) ([QR code](https://drive.google.com/open?id=1sHz-lesr02rtmIJu-0nlOAvq_XsrZAiT)) to get a hand on experience with Polis  
 📹 A [YouTube demo video](https://www.youtube.com/watch?v=Aek5EDdDbds) about Polis conversation  
-🐳 The repositories for container images of our branches on [Docker Hub](https://hub.docker.com/repositories/newjerseystyle)
 
 # Short cut to wiki
 🧭 Tutorials  
@@ -86,4 +85,3 @@ We have [meeting notes of hacknights](https://docs.google.com/document/d/1HzLaCf
 
 We organize helpful information in the Wiki here for our developer and new members as their reference.
 
-> ⚠️ We may still miss something important, you can help us to find them and add them as a contributor in documentation!
